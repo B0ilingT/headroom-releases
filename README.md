@@ -1,2 +1,26 @@
-# headroom-releases
-Contains the release code for headroom scriptable ios script
+![Headroom](banner.png)
+
+# Headroom
+
+A private budgeting app for iPhone that runs inside [Scriptable](https://scriptable.app). It shows what's left to spend this week, helps you set a weekly allowance that fits your pay and bills, and keeps you to it. No account, no server and no bank login: everything stays on your phone.
+
+**Version 3.0.1**
+
+## Install
+
+1. Install **Scriptable** from the App Store (free).
+2. Open **[Install Headroom.scriptable](Install%20Headroom.scriptable)** on your iPhone (or the file a friend sent you) and choose **Scriptable**. It adds a script called **Install Headroom**.
+3. Run **Install Headroom**. It downloads the app as **headroom** next to itself and offers to open it. You can delete the installer afterwards.
+4. Follow the set-up. To put it on your Home Screen with its icon, open **Tools → Automatic capture → On your Home Screen**: it adds the ready-made [Headroom shortcut](shortcuts/headroom.shortcut) and saves the icon to Photos for you. Keep the script's name as **headroom**; that's what the shortcut opens.
+
+## Updates
+
+Headroom checks this page about twice a day. When there's a new version it shows a card on Home with what's new; one tap installs it, and the version you had is kept in *Headroom backups* in Scriptable's folder. Your data is stored separately and is never touched by an update.
+
+## Guides
+
+- [Using Headroom](docs/GUIDE.md)
+- [Logging Apple Pay and bank payments automatically](docs/CAPTURE.md)
+- [Installing, widgets and shortcuts](docs/INSTALL.md)
+
+This folder only ever holds the built app. It never contains anyone's data.

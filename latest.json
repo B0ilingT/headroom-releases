@@ -1,0 +1,5 @@
+{
+ "version": "3.0.1",
+ "notes": "• A ready-made Headroom shortcut for your Home Screen. Tools → Automatic capture → *On your Home Screen*: tap Add the Headroom shortcut, then Save the icon to Photos, then Add to Home Screen and pick the icon. It opens Headroom straight away.\n• Installing is one tap: send a friend `Install Headroom.scriptable`. They open it, Scriptable adds the installer, and running it downloads the app.\n• Clearer update messages: \"No version has been published yet\" instead of blaming your connection when the release page is empty.\n• The app's script is now called headroom (lowercase), which is what the shortcut opens. New installs are named that way; if yours has another name, the set-up screen tells you to rename it.",
+ "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
+}
