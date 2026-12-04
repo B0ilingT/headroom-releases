@@ -123,7 +123,7 @@ To give a friend the app, send them **`Install Headroom.scriptable`** (they tap 
 
 ## Ready-made shortcuts
 
-Shortcuts can be shared as iCloud links, so each friend can add them with one tap from **Tools → Automatic capture**:
+Shortcuts can be shared as iCloud links, so each friend can add them with one tap from **Tools → Preferences → Home Screen** (the app shortcut) and **Tools → Automatic capture** (the two capture shortcuts):
 
 | Key in `package.json` → `"shortcuts"` | Shortcut | What it does |
 | --- | --- | --- |
