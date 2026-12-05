@@ -382,7 +382,7 @@ Tools has the things that help you decide, and one **Settings** row for everythi
   - **Payments and categories:** Payment cards, Payment names and Payment rules (how payments find the right account and name), and Categories.
   - **Preferences:** appearance, text size, calendar and your AI key.
   - **Automatic capture** and **Home Screen** set-up.
-  - **Backup and data** and **Check for updates.**
+  - **Backup and data** and **Check for updates.** After **Update now**, Headroom restarts in the new version by itself (from 3.11.0 on), so there is no need to close it and open it again.
 
 Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the **Import** button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
 

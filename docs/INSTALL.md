@@ -34,7 +34,7 @@ If the screen ever stays black, an alert appears with **Open anyway** and **Expo
 
 ### Updating to a new version
 
-**Automatically:** when a new version is published, Home shows **Update available**. Tap **See what's new** → **Update now**, then close and reopen Headroom. You can also check any time in **Tools → Check for updates**. The version you had is kept in the "Headroom backups" folder in Scriptable, and your data isn't touched.
+**Automatically:** when a new version is published, Home shows **Update available**. Tap **See what's new** → **Update now**. Headroom downloads the new version and restarts in it by itself, and says **Updated to Headroom …** at the bottom. (Updating *to* 3.11.0 is the last time you need to close and reopen it yourself, because the version doing the update has to know how to restart.) You can also check any time in **Tools → Check for updates**. The version you had is kept in the "Headroom backups" folder in Scriptable, and your data isn't touched.
 
 **By hand:** open **headroom** in Scriptable, select all, and paste the new `Headroom.js` over it. Or overwrite the file in iCloud Drive → Scriptable. Your data is separate (it's in Scriptable's local storage), so it stays as it is. The app backs it up each time it opens, and Tools → Export everything saves a copy at any time. Tools also shows which version you're running.
 
