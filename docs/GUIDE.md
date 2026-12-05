@@ -12,7 +12,7 @@ Everything the app does, where to find it and how to get the most out of it. The
 1. [Getting started](#-getting-started)
 2. [How the app is organised](#-how-the-app-is-organised)
 3. [🏠 Home](#-home)
-   - [Left to spend](#left-to-spend) · [Needs attention](#needs-attention) · [Your money](#your-money) · [Payday check](#payday-check)
+   - [Left this week](#left-this-week) · [Needs attention](#needs-attention) · [Your money](#your-money) · [Payday check](#payday-check)
 4. [✍️ Logging spending](#️-logging-spending)
 5. [📋 Spending](#-spending)
    - [Transactions](#transactions) · [Insights](#insights)
@@ -31,7 +31,7 @@ Everything the app does, where to find it and how to get the most out of it. The
 
 ## 🚀 Getting started
 
-The first time you open the app, a **setup guide** walks you through six short screens. Each is saved as you go, and the guide only appears once.
+The first time you open the app, set-up asks for just your pay, then shows your weekly budget straight away. Tap **Set up the rest now** to carry on through the remaining screens, or **Done** to start using the app: Home then shows a **Finish setting up** checklist (Deductions, Accounts, Bills, Savings), one tap and about a minute each. **Hide this** removes it; everything is also in **Budget → Budget check-up**. The screens are:
 
 | Step | What you enter |
 |---|---|
@@ -40,7 +40,7 @@ The first time you open the app, a **setup guide** walks you through six short s
 | **Deductions** | Pension %, salary sacrifice, student loan plan, share scheme (ESPP) % |
 | **Accounts** | Current balances for your accounts (current, savings, cards) |
 | **Bills** | Your regular bills and subscriptions |
-| **Weekly money** | How much you save on payday, and a recommended weekly allowance |
+| **Weekly money** | How much you save on payday, and a recommended weekly budget |
 
 Everything can be changed later. **Budget → Budget check-up** brings the guide back with your answers filled in.
 
@@ -54,31 +54,34 @@ Each tab covers one job, so everything for that job is in one place:
 
 | Tab | The question it answers | What's there |
 |---|---|---|
-| 🏠 **Home** | *How am I doing this week, and does anything need me?* | Left to spend, quick actions, everything needing attention, your money right now, coming up, recent |
+| 🏠 **Home** | *How am I doing this week, and does anything need me?* | Left this week, quick actions, everything needing attention, your money right now, coming up, recent |
 | 📋 **Spending** | *Where has my money gone?* | **Transactions** (search, filters, every payment) and **Insights** (trends, habits, breakdown, where to cut), switched at the top |
-| 📅 **Budget** | *What's the plan for the month?* | Weekly allowance (with the realistic figure inside it), budget check-up, pay, payday extras, bills, plans, savings goals and targets, top to bottom in that order |
+| 📅 **Budget** | *What's the plan for the month?* | Weekly budget (with the realistic figure inside it), budget check-up, pay, payday extras, bills, plans, savings goals and targets, top to bottom in that order |
 | 🏦 **Accounts** | *What do I have and what do I owe?* | **Now:** net worth, bank accounts, investments, pension, cards, loans, money owed to you and your credit score. **Future:** strategies, where your money will be, and the assumptions behind it (growth, pay rise, inflation) |
 | 🧰 **Tools** | *Help me decide, or change a setting* | **Before you spend:** Can I buy it?, Ask any AI, lump sum planner, bonus calculator. **Settings:** About you, Payments and categories, Preferences, Backup and data |
 
 **Getting around:**
 - **ⓘ buttons:** screens show the short version. Tap ⓘ beside a figure or section header for the explanation.
-- **Appearance:** Tools → Preferences → Automatic, Light or Dark, a softer dark, and an accent colour.
+- **Appearance:** Tools → Settings → Preferences → Automatic, Light or Dark, a softer dark, and an accent colour.
 - **Sheets** (the cards that slide up) have **Cancel/Done** on the left and **Save/Add** on the right. **Swipe a sheet down** by its handle or title to close it, and press **return** on the keyboard to save.
 - **Keyboard:** tap an empty part of a sheet to put the keyboard away. ⓘ pop-ups and messages always show above the keyboard.
 - **Going deeper inside a sheet** works like iOS Settings: the next screen slides in with **‹ Back** (or the name of where you came from) on the left. Back, or saving, returns you to the list you came from. Swiping down closes the lot.
-- **+** at the top of each tab is where you add things. On Home and Spending it adds an expense. On **Budget** and **Accounts** it opens a menu of everything you can add there (bills, plans, payday extras and savings goals; accounts, cards, loans, investments, pensions, Trading 212, share sales, money on its way and money someone owes you). An empty section also shows its own **Add** row, so a new setup isn't a blank page.
+- **Logging a payment:** the round **+** at the bottom right of Home and Spending, within thumb reach. The new-payment sheet also has **Not bought yet? Check if you can afford it**, which opens Can I buy it? with what you typed.
+- **+** at the top of **Budget** and **Accounts** opens a menu of everything you can add there (bills, plans, payday extras and savings goals; accounts, cards, loans, investments, pensions, Trading 212, share sales, money on its way and money someone owes you). An empty section also shows its own **Add** row, so a new setup isn't a blank page.
 - Tapping **Spending** in the tab bar always takes you back to the transaction list.
 
 ---
 
 ## 🏠 Home
 
-### Left to spend
+### Left this week
+The card shows one big number, what you've spent of your weekly budget and what's left today, the day bars, and whether you're on track. Tap **Details** for the rest: the weekly budget, anything carried from earlier weeks, what's planned, today's share, the amount for each day after today and the forecast for Sunday.
+
 The ring on the right of the week card shows how much of this week's money is still free: **green** while you're within pace, **orange** when you're spending faster than the days are passing, **red** once it's gone. A faint arc is money held for plans.
 
-The big number is your **weekly allowance minus what you've spent and what's already planned** this week. Weeks run Monday to Sunday.
+The big number is your **weekly budget minus what you've spent and what's already planned** this week. Weeks run Monday to Sunday.
 
-**Realistic if lower:** if your real balances can't cover your target, Left to spend shows what they do cover instead, and says so. "What they cover" means your money until the payday after next, after bills, savings and card payments, spread over the weeks (the same figure as **Realistically £X a week**). Your target doesn't change. To always show the target, go to **Budget → Weekly allowance → Left to spend shows → My target**. The lock-screen widget uses the same figure.
+**Realistic if lower:** if your real balances can't cover your target, Left this week shows what they do cover instead, and says so. "What they cover" means your money until the payday after next, after bills, savings and card payments, spread over the weeks (the same figure as **Realistically £X a week**). Your target doesn't change. To always show the target, go to **Budget → Weekly allowance → Left to spend shows → My target**. The lock-screen widget uses the same figure.
 
 - **The bar:** the solid part is spent, the lighter part is planned.
 - **The day columns:** what you spent each day. The line on each column is that day's amount to spend, and a red column means you went over it. A dot marks a day with a plan. **Tap a day** to see its payments, how far over or under you were, and to add one to that day.
@@ -92,9 +95,9 @@ Below the week card, Home shows the cards you choose. Tap **Edit Home** at the b
 - **On Home** lists your cards. Tap the red **−** to remove one, and drag the **≡** handle to reorder.
 - Below are **more cards** to add with the green **+**, grouped as Spending (shortcuts, quick add, today, this month, this week by category, last 8 weeks, recent payments), Pay and plans (payday, your money, really a week, coming up, bills before payday, plans, saving for, NHS shift pay), Accounts (net worth, savings, investments, credit cards, owed to you, credit score, inflation), and **one card for each holding and each account**.
 - **Small** cards sit side by side, like iPhone widgets. A small card on its own fills the row.
-- **Reset to the standard layout** puts back: Shortcuts, Quick add, Today, Payday, Your money, Coming up and Recent.
+- **Reset to the standard layout** puts back: Quick add, Coming up, Your money and Recent (Shortcuts, Today and Payday are a tap away in Edit Home).
 
-Left to spend and anything that needs your attention always come first, so the point of Home (this week's money) never moves.
+Left this week and anything that needs your attention always come first, so the point of Home (this week's money) never moves.
 
 ### Needs attention
 Anything that needs you shows here, and only when it's relevant. The two most important show; any others fold into **N more suggestions**. Each card is a short title, one line, an ⓘ for the detail, and buttons. Nothing else in the app nags you, and there are no notifications.
@@ -106,7 +109,7 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **Realistically £X a week** | Your money can't support your target | **Get back on track**. See [target vs realistic](#weekly-budget-target-vs-realistic) |
 | **Back on track by…** | You've picked a recovery plan | Tap to review or stop it |
 | **Still want…?** | Something on your wait list has waited 48 hours | Opens *Can I buy it?* with **Buy** and **Drop** |
-| **Allowance suggestion** | You keep landing well under or over budget | Accept, dismiss or see why |
+| **Weekly budget suggestion** | You keep landing well under or over budget | Accept, dismiss or see why |
 | **New pay period: quick check-up?** | Start of each pay period | Runs back through setup with your answers filled in |
 | **Is £X in your spending account?** | Once a week, if you haven't checked your balance | **Yes** keeps the app's figure, **No, update** opens Update balances, **Later** asks again in 3 days. Catches cash, missed captures and refunds before they skew what's left |
 | **Ahead of your usual pace** | This week's spending is well above what you usually spend by the same day (at least 25% and £15 more, compared with your last 3 to 6 weeks) | **See this week** or **OK** (quiet for the rest of the week) |
@@ -117,7 +120,7 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
 
 ### Your money
-Two figures: **Until payday** (with days to go) and **After payday** (with the date). Tap **How it adds up** for the breakdown below, and ⓘ on either figure for what it includes.
+Two figures: **Enough until payday?** (Yes, with what's spare, or how much you're short) and **After payday** (with the date). Tap **How it adds up** for the breakdown below, and ⓘ on either figure for what it includes.
 
 | Line | Meaning |
 |---|---|
@@ -125,7 +128,7 @@ Two figures: **Until payday** (with days to go) and **After payday** (with the d
 | **Card line** | What's on cards you clear from your next pay. Not taken off today, because it comes out of the next pay |
 | **Owed to you** | Money people owe you. Shown, but not counted until it's paid back |
 | **Payday breakdown** | Pay (plus extras), minus each card's payoff (owed now plus what you'll probably add before payday), minus your savings transfer = **You'll actually have** |
-| **What you can really spend** | What you can spend each week until the payday after next. Green if it covers your target, red if not. Tap it for the full breakdown (also at the top of **Budget → Weekly allowance**) |
+| **Your balances allow** | What your real balances allow each week until the payday after next. A one-off on payday (a bonus or shares sold) is shown but not spread over the weeks. Green if it covers your target, red if not. Tap it for the full breakdown (also at the top of **Budget → Weekly allowance**) |
 
 **Update** opens *Update balances*.
 
@@ -184,6 +187,8 @@ The switch at the top moves between **Transactions** and **Insights**. The impor
 - Payments are grouped by day. Split ones show "Your share · X owes £Y"; bills show their type.
 
 ### Insights
+Insights has three parts: **Your plan** (where your take-home pay goes and personal pointers; **Full breakdown** opens the detailed split), **This month** (the month in review, categories, the last 8 weeks and the biggest payments) and **Habits** (where you could cut, patterns and repeat purchases).
+
 **Your money plan** comes first: a bar showing where your take-home pay goes each month (needs, wants, and what's left over), next to the common 50/30/20 guide, then up to five pointers worked out from your own figures. Each has an ⓘ with the rule behind it:
 - **Safety net:** how many months of essentials your emergency savings cover, and a monthly amount that would reach 3 months in a year.
 - **Clear expensive debt first:** a card or loan charging more interest than your savings earn.
@@ -195,7 +200,7 @@ It needs about 3 weeks of logged spending. It's general information worked out f
 
 | Section | What you get |
 |---|---|
-| **Last 8 weeks** | Weekly spending against your allowance (the dashed line) |
+| **Last 8 weeks** | Weekly spending against your weekly budget (the dashed line) |
 | **By category** | The last 30 days by category. Tap one to open its subcategories |
 | **Habits this week** | Anything you're tracking, against its weekly limit |
 | **Where your money goes** | Monthly split of your **Take-home** (or **Whole salary**, including tax, NI, pension, student loan and ESPP) into bills by type, savings, spending by category and what's left, as % and £ |
@@ -213,14 +218,14 @@ It needs about 3 weeks of logged spending. It's general information worked out f
 One page, in the order a month works: what you can spend, what comes in, what goes out, what's planned, what you're saving for.
 
 ### Spending money each month
-Take-home − bills − savings − money set aside for plans, against what your weekly allowance costs per month. It shows **spare** or **short**, and in Fixed mode offers to switch to the automatic figure.
+Take-home − bills − savings − money set aside for plans, against what your weekly budget costs per month. It shows **spare** or **short**, and in Fixed mode offers to switch to the automatic figure.
 
 ### Weekly budget, target vs realistic
-- **Weekly allowance** is your **target**:
+- **Weekly budget** is your **target**:
   - **Automatic** follows your pay, bills and savings, keeping about £50 a month spare.
   - **Fixed** is a number you set.
   - **Carry over between weeks:** Overspending (default), Over and under, or Off. Resets on payday.
-  - **Weekly top-up:** if you move your allowance to a separate spending account every Monday, turn this on and both balances stay right.
+  - **Weekly top-up:** if you move your weekly budget to a separate spending account every Monday, turn this on and both balances stay right.
   - **Learning from your spending:** every week it looks at the last 4 and suggests a better figure (on Home). **Apply automatically** makes the change and lets you undo.
 - **Realistic weekly budget** is what you can actually spend each week until the payday after next:
 
@@ -360,13 +365,14 @@ Add scores from **Experian** (0–999), **Equifax / ClearScore** (0–1000) or *
 
 ## 🧰 Tools
 
-Tools has two groups, and each thing lives in one place:
+Tools has the things that help you decide, and one **Settings** row for everything that configures the app:
 - **Before you spend:** Can I buy it?, Ask any AI, Plan a lump sum, Bonus and shares.
-- **Settings:**
+- **Settings** (one screen):
   - **About you:** age, work, hours a week and pay reviews, and **NHS shift pay** inside it.
   - **Payments and categories:** Payment cards, Payment names and Payment rules (how payments find the right account and name), and Categories.
-  - **Preferences:** appearance, calendar and your AI key.
-  - **Backup and data.**
+  - **Preferences:** appearance, text size, calendar and your AI key.
+  - **Automatic capture** and **Home Screen** set-up.
+  - **Backup and data** and **Check for updates.**
 
 Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the ⬇ button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
 
@@ -390,7 +396,7 @@ The **wait list** is at the bottom of the same screen. After 48 hours, items sho
   - *Sell my ACME shares in April at $260, into NatWest* (with a capital gains tax estimate you can turn off for an ISA)
   - *Pay off the car loan in May from NatWest*
   - *Move £200 a month into the ISA until next December*
-  - *A 4% pay rise from April*, *a £3,000 car deposit in June*, *cut my allowance to £120 from January*
+  - *A 4% pay rise from April*, *a £3,000 car deposit in June*, *cut my weekly budget to £120 from January*
 - Turn strategies on or off to compare. The card shows net worth **with** your strategies against **as things are**, the chart shows both lines, and **Where your money will be** lists every account at the end date with the change.
 - **Milestones** call out loans paid off (and how much sooner), the month an account would go overdrawn, and when you'd reach your savings goal.
 - Pick **1 to 10 years**. **Today's money** takes inflation off. **Cautious** assumes no investment growth and sale prices 20% below plan, for when it doesn't all work out.
@@ -409,13 +415,13 @@ The **wait list** is at the bottom of the same screen. After 48 hours, items sho
 - **The forecast** is the Bank of England's (about 5% by mid-2027, 4% by the end of 2027, back near 2% by late 2028). It only changes when the Bank publishes a new report, so the app flags it once it's over three months old. Or choose **My own rate**.
 - **Buying power:** what an amount will be worth in 1 to 20 years, what you'd need then to match it, and a chart.
 - **Your money:** each current and savings account against inflation, using the interest rate you set on the account, and how much buying power it loses a year.
-- **Your costs:** your bills in future, your allowance a year from now, and the rise you'd need to keep up.
+- **Your costs:** your bills in future, your weekly budget a year from now, and the rise you'd need to keep up.
 
 ### About you
-**Tools → About you.** Age, gender, region, job title, employer, sector, level, experience, when you started, hours a week (used for "hours of work"), your last pay rise and when reviews happen, how work is going and your next step. All optional and stored only on your phone. It feeds the pay rise outlook and the **Ask any AI** prompts.
+**Tools → Settings → About you.** Age, gender, region, job title, employer, sector, level, experience, when you started, hours a week (used for "hours of work"), your last pay rise and when reviews happen, how work is going and your next step. All optional and stored only on your phone. It feeds the pay rise outlook and the **Ask any AI** prompts.
 
 ### NHS shift pay
-**Tools → About you → NHS shift pay** (the row shows when your job looks like NHS work; once it's on it's also under **Budget → Pay**). Off unless you turn it on. It's for anyone on NHS **Agenda for Change** pay in England. That includes nurses on wards, in the community or on a crisis team, mental health nurses, healthcare assistants, midwives and therapists. It doesn't cover doctors or ambulance crews, whose rules differ. It works out your enhancements from your shifts and adds them, after tax, to the payday they're paid on. Once it's on, Home's payday figures, the budget, Can I buy it? and Strategies all include it.
+**Tools → Settings → About you → NHS shift pay** (the row shows when your job looks like NHS work; once it's on it's also under **Budget → Pay**). Off unless you turn it on. It's for anyone on NHS **Agenda for Change** pay in England. That includes nurses on wards, in the community or on a crisis team, mental health nurses, healthcare assistants, midwives and therapists. It doesn't cover doctors or ambulance crews, whose rules differ. It works out your enhancements from your shifts and adds them, after tax, to the payday they're paid on. Once it's on, Home's payday figures, the budget, Can I buy it? and Strategies all include it.
 
 **Set up:**
 - **Trust pay rules:** whether your trust pays bank shifts weekly (through its staff bank) or with your monthly salary. Agenda for Change rates are the same in every trust in England.
@@ -454,7 +460,7 @@ Sold shares, or waiting for a refund? **Accounts → + → Sell shares** or **Mo
 - **Something else:** what it is and the amount.
 - **Paying into** and **Expected** (two working days ahead unless you change it).
 
-Until it arrives it counts as yours: in net worth, in **Until payday** if expected before payday (otherwise after payday) and in Strategies. Accounts shows it under **On its way**.
+Until it arrives it counts as yours: in net worth, in **Enough until payday?** if expected before payday (otherwise after payday) and in Strategies. Accounts shows it under **On its way**.
 
 It's ticked off when it lands:
 - by your bank's money-in notification for that amount,
@@ -464,7 +470,7 @@ It's ticked off when it lands:
 Tap an item to change it, mark it arrived or delete it. Deleting a share sale's item leaves the sale on the holding.
 
 ### Payment cards
-**Tools → Payments and categories → Payment cards.** Every card name Apple Pay or a notification has logged a payment with, and the account each one goes to. Pick an account for a card and it always goes there. **Move past payments too** moves the ones already logged. **Automatic** goes back to the app's own choice, shown in brackets. Changing the account on a single payment does the same for its card.
+**Tools → Settings → Payments and categories → Payment cards.** Every card name Apple Pay or a notification has logged a payment with, and the account each one goes to. Pick an account for a card and it always goes there. **Move past payments too** moves the ones already logged. **Automatic** goes back to the app's own choice, shown in brackets. Changing the account on a single payment does the same for its card.
 
 ### Categories
 **How payments get their category**, in order: your own rules ("use this for every payment like this"), then what you chose before for the same shop, then the built-in list of UK shops and keywords. Change one payment's category and the other payments from that shop that the app filed for you follow; anything you picked yourself is never changed. An unknown independent paid through a card reader (SumUp, Square, Zettle) or Apple Pay gets a **best guess** from the time and amount (a small coffee in the morning, lunch around midday, a meal in the evening). It shows **Best guess** in orange until you confirm or change it.
@@ -489,7 +495,7 @@ Spending sorts into 16 categories, each with subcategories:
 - **Search:** wherever you pick a category (payment names, statement import, the 🔍 Search chip on a payment) there's a searchable tree. Type and it suggests categories, subcategories and shops it knows ("uber" → Eating out · Takeaway & delivery); tap ▸ to open a category's subcategories. It also suggests from the statement text, e.g. "AMERICAN EXP" → *Paying off Amex*.
 - **Not spending:** *Paying off a credit card*, *Moving money to my own account*, *Bill* (with its type) and *Ignore* are in the same picker. Card payments and transfers never count as spending; on a payment they're the **Card bill** and **Transfer** options at the top.
 - When you add a payment, the category picks itself from the name until you choose one. The picker shows your most-used categories first; **More** shows the rest.
-- **Add your own:** tap **New** in the picker or **+ Add** under the subcategories, or go to **Tools → Payments and categories → Categories** to add a category with its own colour and icon, add subcategories to any category, rename or delete your own, or hide built-in ones you never use.
+- **Add your own:** tap **New** in the picker or **+ Add** under the subcategories, or go to **Tools → Settings → Payments and categories → Categories** to add a category with its own colour and icon, add subcategories to any category, rename or delete your own, or hide built-in ones you never use.
 - **Sort payments into categories again** fills in missing subcategories and moves payments filed under Other when the shop is recognised. It never changes payments set by a rule.
 - When you updated to 1.7, existing payments were sorted once the same way.
 
@@ -589,7 +595,7 @@ Parameter `week` shows the week's figure on the Lock Screen instead; `check` mak
 |---|---|---|
 | **When you pay** | Nothing with Apple Pay and notifications; otherwise **Add** or a quick pick | 5 s |
 | **Before a treat** | **Can I buy it?** | 15 s |
-| **Glance at Home** | Left to spend, and anything under *Needs attention* | 10 s |
+| **Glance at Home** | Left this week, and anything under *Needs attention* | 10 s |
 | **Every week or two** | **Spending → ⬇ Import**; name anything new in **Payment names** | 2 min |
 | **Payday** | Confirm pay on Home → **Update** balances → pay off the card | 1 min |
 | **Start of a pay period** | Quick check-up; glance at **Spending → Insights** | 2 min |
@@ -650,5 +656,5 @@ Tap it in **Budget** to see the whole sum. Common causes: a big card balance com
 <details>
 <summary><b>How do I move to a new phone?</b></summary>
 
-**Tools → Backup and data → Export everything** → save it to iCloud Drive. On the new phone, install Scriptable and the script, then **Tools → Backup and data → Restore from a backup file**.
+**Tools → Settings → Backup and data → Export everything** → save it to iCloud Drive. On the new phone, install Scriptable and the script, then **Tools → Settings → Backup and data → Restore from a backup file**.
 </details>
