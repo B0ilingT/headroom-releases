@@ -35,7 +35,7 @@ The first time you open the app, a **setup guide** walks you through six short s
 
 | Step | What you enter |
 |---|---|
-| **Welcome** | What the app does. **Skip** if you'd rather set things up yourself |
+| **Welcome** | What the app does, and that your data stays on your iPhone. **Try it first with example data** opens a demo (nothing is saved; **Set up mine** leaves it). **Skip** if you'd rather set things up yourself |
 | **Your pay** | Salary before tax, payday and what happens when payday falls on a weekend |
 | **Deductions** | Pension %, salary sacrifice, student loan plan, share scheme (ESPP) % |
 | **Accounts** | Current balances for your accounts (current, savings, cards) |
@@ -108,7 +108,10 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **Still want…?** | Something on your wait list has waited 48 hours | Opens *Can I buy it?* with **Buy** and **Drop** |
 | **Allowance suggestion** | You keep landing well under or over budget | Accept, dismiss or see why |
 | **New pay period: quick check-up?** | Start of each pay period | Runs back through setup with your answers filled in |
-| **Back up your data** | No backup for 30 days | Exports a backup, or **Remind me in 2 weeks** |
+| **Is £X in your spending account?** | Once a week, if you haven't checked your balance | **Yes** keeps the app's figure, **No, update** opens Update balances, **Later** asks again in 3 days. Catches cash, missed captures and refunds before they skew what's left |
+| **Ahead of your usual pace** | This week's spending is well above what you usually spend by the same day (at least 25% and £15 more, compared with your last 3 to 6 weeks) | **See this week** or **OK** (quiet for the rest of the week) |
+| **Back up your data** | No backup for 30 days, and automatic backups aren't on | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
+| **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
 
 ### Your money
 Two figures: **Until payday** (with days to go) and **After payday** (with the date). Tap **How it adds up** for the breakdown below, and ⓘ on either figure for what it includes.
@@ -170,7 +173,7 @@ With the standard layout: **Quick add** (chips for things you buy often), **Comi
 The switch at the top moves between **Transactions** and **Insights**. The import (⬇) and **+** buttons are always at the top.
 
 ### Transactions
-- **Swipe a payment left** to delete it: a short swipe shows **Delete**, a long swipe deletes straight away. **Undo** appears for a few seconds.
+- **Swipe a payment left** to delete it: a short swipe shows **Delete**, a long swipe deletes straight away. **Undo** appears for a few seconds. After editing a payment, **Undo** puts it back as it was (including any similar payments the edit changed).
 - **Search** by name, category, statement text or amount. Results show a total.
 - **Account chips** filter to one account.
 - **The month card:** spending this month against the same point last month, no-spend days, bills and transfers out, and a category bar. **Tap a category** in the legend to show only those payments, then a **subcategory** chip (e.g. Takeaway & delivery) to narrow further; tap the chip (✕) to clear it.
@@ -527,12 +530,12 @@ About **2,000 UK shops, services and bill payees** are recognised automatically 
 ### Settings: preferences and your data
 | Item | What's there |
 |---|---|
-| **Preferences** | **Appearance**: Automatic, Light or Dark, a softer grey dark, and nine accent colours, applied straight away. Also read my calendar and your Anthropic API key (iOS Keychain). Hours a week and "anything else" for AI prompts are in **About you** |
-| **Backup and data** | **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
+| **Preferences** | **Appearance**: Automatic, Light or Dark, a softer grey dark, and nine accent colours, applied straight away. **Text size**: Automatic follows your iPhone's text size (Display & Brightness → Text Size) up to 120%, or choose Standard, Large (110%) or Larger (120%). Also read my calendar and your Anthropic API key (iOS Keychain). Hours a week and "anything else" for AI prompts are in **About you** |
+| **Backup and data** | **Automatic backups**: off unless you turn it on. Once a week, when you open the app, a dated copy goes to *iCloud Drive → Scriptable → Headroom data backups*; the newest 8 are kept, and **Restore from an automatic backup** lists them by date (tap twice to restore; what's there now is saved first). · **Copy diagnostics** for reporting a problem: versions, which features are on, counts and recent errors, never amounts or names. · **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
 
 The app version and a link to the repo are at the bottom.
 
-**Privacy in one line:** everything lives in one file on your phone. The app only goes online for:
+**Privacy in one line:** everything lives in one file on your phone (plus weekly copies in your own iCloud Drive, only if you turn automatic backups on). The app only goes online for:
 - share prices (Yahoo Finance)
 - provider logos (the provider's own site or a favicon service, once per provider)
 - your Trading 212 account, if connected (read-only, straight to Trading 212)

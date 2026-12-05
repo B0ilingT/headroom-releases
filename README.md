@@ -4,11 +4,11 @@
 
 A private budgeting app for iPhone that runs inside [Scriptable](https://scriptable.app). It shows what's left to spend this week, helps you set a weekly allowance that fits your pay and bills, and keeps you to it. No account, no server and no bank login: everything stays on your phone.
 
-**Version 3.0.2**
+**Version 3.1.0**
 
 ## Your data stays on your iPhone
 
-Headroom has no account, no server and no cloud storage. Everything you enter is saved only on your iPhone, inside Scriptable, and the developer can't see it. (It is included in your iPhone's own backup if you use one, like any app.)
+Headroom has no account, no server and no cloud storage. Everything you enter is saved only on your iPhone, inside Scriptable, and the developer can't see it. (It is included in your iPhone's own backup if you use one, like any app. You can also turn on weekly backups to your own iCloud Drive; that's off unless you choose it.)
 
 It goes online only to fetch share prices, UK inflation figures, bank and shop logos, and app updates. It sends your details somewhere else only if you choose to: Trading 212 (if you add your read-only key) or an AI service (if you add a key and ask for a second opinion). The code is public here so anyone can check.
 
