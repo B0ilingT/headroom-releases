@@ -110,6 +110,9 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **New pay period: quick check-up?** | Start of each pay period | Runs back through setup with your answers filled in |
 | **Is £X in your spending account?** | Once a week, if you haven't checked your balance | **Yes** keeps the app's figure, **No, update** opens Update balances, **Later** asks again in 3 days. Catches cash, missed captures and refunds before they skew what's left |
 | **Ahead of your usual pace** | This week's spending is well above what you usually spend by the same day (at least 25% and £15 more, compared with your last 3 to 6 weeks) | **See this week** or **OK** (quiet for the rest of the week) |
+| **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
+| **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
+| **… trial ends …** | A bill's free trial ends within 3 days | **Keep it** or **I've cancelled it** (removes the bill) |
 | **Back up your data** | No backup for 30 days, and automatic backups aren't on | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
 | **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
 
@@ -239,6 +242,15 @@ Take-home − bills − savings − money set aside for plans, against what your
 - **Found in your statements:** regular payments spotted in imports. **Add** turns one into a bill.
 - Each bill has a **display name**, type, amount, frequency (monthly, yearly, weekly, every 4 weeks), day, account and **On statements as**. Bills move the right account's balance on their due date.
 - **Price changes:** if the last statement payment for a bill was a different amount (e.g. Netflix went up), the bill shows **"Last paid £X"**. Open it and tap **Use that amount**. After a statement import, the app also offers to update every bill that changed in one go.
+
+### Monthly limits
+Budget → **+** → **Monthly limit for a category**. Pick a category and an amount (it shows your 3-month average to help). Budget lists each limit with a bar: green when on course, orange when you're on course to go over, red when over. Home tells you once at 90% and once if you go over.
+
+### Trips and holidays
+Budget → **+** → **Trip or holiday**: name, dates and a budget. Everything you spend between those dates comes out of the trip instead of your weekly budget; bills carry on as normal. While you're away, Home shows what's left and roughly how much a day.
+
+### Bills calendar
+Budget → **Bills calendar**: a month grid with a dot for each bill (red), payday (green), plan (blue) and trip (orange). Tap a day to jump to it in the list below; swipe between months with the arrows.
 
 ### Plans and upcoming costs
 - **Small plans** (pub, cinema) come out of **that week's money** and show as "planned" on Home.
