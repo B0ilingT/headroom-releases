@@ -487,6 +487,10 @@ Tap an item to change it, mark it arrived or delete it. Deleting a share sale's 
 ### Categories
 **How payments get their category**, in order: your own rules ("use this for every payment like this"), then what you chose before for the same shop, then the built-in list of UK shops and keywords. Change one payment's category and the other payments from that shop that the app filed for you follow; anything you picked yourself is never changed. An unknown independent paid through a card reader (SumUp, Square, Zettle) or Apple Pay gets a **best guess** from the time and amount (a small coffee in the morning, lunch around midday, a meal in the evening). It shows **Best guess** in orange until you confirm or change it.
 
+Your choices also carry forward: a new statement line or Apple Pay payment from a shop you've filed yourself follows that choice, even when the built-in list says something else (the statement import screen already shows it). Apple Pay payments have **Use this name and category for every payment like this** too, and it's on by default for shops the app doesn't know. Rename an Apple Pay payment and it remembers the name it came in with, so the next one from that shop is spotted and renamed for you. Saving a payment without changing anything never makes a rule. Payments from before 3.10.0 aren't moved.
+
+**Names:** shop names are tidied the same way for statements and Apple Pay: card-reader prefixes (SumUp, Square, Zettle, Dojo, Worldpay and others) and *Ltd*, *Limited* and *PLC* come off, "RED LION (THE)" reads *The Red Lion*, and names with numbers in them stay whole (*O2 Academy*). A shop paid through PayPal is named after the shop, not PayPal. When the app only knows the kind of shop (a florist, a hotel, a barber), it keeps the shop's own name and uses the kind for the category.
+
 Spending sorts into 16 categories, each with subcategories:
 
 | Category | Subcategories |
@@ -503,7 +507,7 @@ Spending sorts into 16 categories, each with subcategories:
 | Holidays & travel | Flights, Hotels & stays, Holidays, Car hire & airport extras, Spending abroad |
 | Pets · Gifts & giving · Kids & family · Learning & work · Personal · Other | Each with their own |
 
-- About **2,000 UK shops, brands, services and common payment types** (barbers, takeaways, parking and so on) are recognised from statements, Apple Pay and receipts, with both category and subcategory ("UBER *EATS" → Eating out · Takeaway, "TESCO PFS" → Transport · Fuel, "PAYPAL *EBAY" → Shopping · Marketplaces).
+- About **3,600 UK shops, brands, services and common payment types** (barbers, takeaways, parking and so on) are recognised from statements, Apple Pay and receipts, with both category and subcategory ("UBER *EATS" → Eating out · Takeaway, "TESCO PFS" → Transport · Fuel, "PAYPAL *EBAY" → Shopping · Marketplaces).
 - **Search:** wherever you pick a category (payment names, statement import, the 🔍 Search chip on a payment) there's a searchable tree. Type and it suggests categories, subcategories and shops it knows ("uber" → Eating out · Takeaway & delivery); tap ▸ to open a category's subcategories. It also suggests from the statement text, e.g. "AMERICAN EXP" → *Paying off Amex*.
 - **Not spending:** *Paying off a credit card*, *Moving money to my own account*, *Bill* (with its type) and *Ignore* are in the same picker. Card payments and transfers never count as spending; on a payment they're the **Card bill** and **Transfer** options at the top.
 - When you add a payment, the category picks itself from the name until you choose one. The picker shows your most-used categories first; **More** shows the rest.
@@ -564,7 +568,7 @@ Enter a bonus or share sale and it suggests a split: **fun money**, **clearing c
 - **Payment names:** every name from your statements, with **Needs a name** first. Set a **Display name**, a **Category** (searchable, see [Categories](#categories); or **Bill** + type, **Paying off a credit card**, **Moving money to my own account** or **Ignore**), the text to match, and optionally **add it as a regular bill**. It applies to every past and future payment.
 - **Payment rules:** every naming rule, with delete. With an API key, **Tidy payment names with AI** (it only sends statement descriptions).
 
-About **2,000 UK shops, services and bill payees** are recognised automatically (see [Categories](#categories)). Bill types are:
+About **3,600 UK shops, services and bill payees** are recognised automatically (see [Categories](#categories)). Bill types are:
 
 🏠 Rent & housing · 🏛️ Council tax · ⚡ Energy & water · 📱 Phone & internet · 🚗 Car & transport · 🛡️ Insurance · 💳 Loans & finance · 📺 Subscriptions · 🏋️ Gym & health · 📡 TV licence · ❤️ Charity · Other bills
 
