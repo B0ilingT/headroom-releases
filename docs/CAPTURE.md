@@ -147,3 +147,11 @@ All of these run in the background, so they work with the phone locked: the Appl
 - **Logged to the wrong account:** open the payment and change the account; the app learns it for that card. Or set **Card name in Wallet** on the account, for example "NatWest Debit" (it's the name under the card in the Wallet app).
 - **A notification was logged twice or not at all:** check the shortcut's output in the Shortcuts app's automation history. It says "Already logged …" or "Not a card payment …" when it deliberately skips one.
 - **Asked to confirm each time:** edit the automation and pick **Run Immediately**.
+
+## Log by voice (Siri)
+
+Make a shortcut called **Log spending** with two actions:
+1. **Dictate Text** (or **Ask for Input** → Text, to type instead).
+2. **Run Script** (Scriptable) → **headroom**, with **Dictated Text** as the parameter. Turn **Run In App** off.
+
+Then say *"Hey Siri, log spending"* and something like "£4.50 coffee", "12 pounds lunch at Pret" or "spent 3.20 on the bus". Headroom works out the amount, the shop or item and the category, logs it, and Siri reads back what you've got left. Words like "spent", "on", "at" and "pounds" are ignored; anything it can't place goes under Other for you to tidy later.

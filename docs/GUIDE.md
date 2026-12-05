@@ -181,6 +181,15 @@ The switch at the top moves between **Transactions** and **Insights**. The impor
 - Payments are grouped by day. Split ones show "Your share · X owes £Y"; bills show their type.
 
 ### Insights
+**Your money plan** comes first: a bar showing where your take-home pay goes each month (needs, wants, and what's left over), next to the common 50/30/20 guide, then up to five pointers worked out from your own figures. Each has an ⓘ with the rule behind it:
+- **Safety net:** how many months of essentials your emergency savings cover, and a monthly amount that would reach 3 months in a year.
+- **Clear expensive debt first:** a card or loan charging more interest than your savings earn.
+- **Savings could earn more:** £1,000 or more earning under 3% (or with no rate set), and a note when interest nears your tax-free Personal Savings Allowance, with the current ISA allowance.
+- **Save more on payday:** when you've finished under budget in most recent weeks.
+- **Payday week runs high,** **bills take over half your pay,** and **everyday spending well above 30%** with little left over.
+
+It needs about 3 weeks of logged spending. It's general information worked out from your numbers, not financial advice.
+
 | Section | What you get |
 |---|---|
 | **Last 8 weeks** | Weekly spending against your allowance (the dashed line) |
@@ -416,7 +425,7 @@ The **wait list** is at the bottom of the same screen. After 48 hours, items sho
 | On call | Either the national model (9.5% down to 1% of your basic pay, depending on how often you're on call) or an amount per session. Being called in is paid as overtime. |
 | Sleep-ins and other regular payments | Amounts you set. |
 
-**Shifts.** Type the name of your work calendar exactly as it appears in the Calendar app, for example "Work Calendar", or tap it in the list, then **Read shifts from this calendar**. Only that calendar is read. It's read from 4 months back to 4 months ahead, and again each time the app opens. Events are sorted by the words in their titles:
+**Shifts.** Type the name of your work calendar exactly as it appears in the Calendar app, for example "Shifts", or tap it in the list, then **Read shifts from this calendar**. Only that calendar is read. It's read from 4 months back to 4 months ahead, and again each time the app opens. Events are sorted by the words in their titles:
 - Words like "annual leave", "AL" and "holiday" mean leave. "Bank", "overtime", "on call", "sick" and "sleep in" mean what they say. All-day events like "Off" or "Bank holiday" don't count as work.
 - Any other timed event in your work calendar counts as a shift.
 - All-day events with a shift code, like "LD" or "N", use the times you give each code. Times written in a title, like "Long day 07:30-20:00", are read too.
@@ -446,6 +455,8 @@ Tap an item to change it, mark it arrived or delete it. Deleting a share sale's 
 **Tools → Payments and categories → Payment cards.** Every card name Apple Pay or a notification has logged a payment with, and the account each one goes to. Pick an account for a card and it always goes there. **Move past payments too** moves the ones already logged. **Automatic** goes back to the app's own choice, shown in brackets. Changing the account on a single payment does the same for its card.
 
 ### Categories
+**How payments get their category**, in order: your own rules ("use this for every payment like this"), then what you chose before for the same shop, then the built-in list of UK shops and keywords. Change one payment's category and the other payments from that shop that the app filed for you follow; anything you picked yourself is never changed. An unknown independent paid through a card reader (SumUp, Square, Zettle) or Apple Pay gets a **best guess** from the time and amount (a small coffee in the morning, lunch around midday, a meal in the evening). It shows **Best guess** in orange until you confirm or change it.
+
 Spending sorts into 16 categories, each with subcategories:
 
 | Category | Subcategories |
