@@ -460,7 +460,9 @@ Sold shares, or waiting for a refund? **Accounts → + → Sell shares** or **Mo
 - **Something else:** what it is and the amount.
 - **Paying into** and **Expected** (two working days ahead unless you change it).
 
-Until it arrives it counts as yours: in net worth, in **Enough until payday?** if expected before payday (otherwise after payday) and in Strategies. Accounts shows it under **On its way**.
+**Use it for: Savings or Spending money.** A share sale is **Savings** unless you change it. Savings counts in net worth and Strategies, but not as money to spend: it's left out of **Enough until payday?**, **After payday** and **Your balances allow** (How it adds up lists it as *On its way for savings (not counted)*). Choose **When it arrives → Move to** a savings account or **Put toward** a goal, and when it lands Headroom records the move (do the transfer in your banking app too). **Spending money** counts in **Enough until payday?** if expected before payday (otherwise after payday).
+
+It shows on Accounts under **On its way** and on Budget under **Payday extras**, where you can open and change it.
 
 It's ticked off when it lands:
 - by your bank's money-in notification for that amount,

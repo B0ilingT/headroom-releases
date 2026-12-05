@@ -1,5 +1,5 @@
 {
- "version": "3.6.1",
- "notes": "• Every ⓘ now sits right after the words it explains, on the same line and centred on it. Before, some dropped onto a line of their own (Spending's month total, long labels in Pay rise outlook), sat between two lines (\"Enough until payday?\"), or were pushed to the far edge of section titles (Saving for, Strategies).\n• A new style test (6.info-align) checks every ⓘ on every screen, so this can't slip back.",
+ "version": "3.7.0",
+ "notes": "• Money on its way can be savings: each item has *Use it for: Savings or Spending money*. Share sales are savings by default, so a big sale no longer makes \"Enough until payday?\" or \"Your balances allow\" look like spending money. It still counts in net worth.\n• When it arrives, savings can be moved to a savings account or put toward a goal automatically (Headroom records the transfer).\n• Payday extras on Budget now list money on its way, with the date and whether it's for savings.\n• Fixed: the Investments header on Accounts had a grey band behind it (it shared a class with the Edit Home rows).\n• New style tests: section headers have no background (2.plain-headers), and nothing outside the known surfaces paints a full-width band (2.no-bands). Both catch the Investments bug.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }
