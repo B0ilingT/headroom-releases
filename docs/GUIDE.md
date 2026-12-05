@@ -63,7 +63,7 @@ Each tab covers one job, so everything for that job is in one place:
 **Getting around:**
 - **ⓘ buttons:** screens show the short version. Tap ⓘ beside a figure or section header for the explanation.
 - **Appearance:** Tools → Settings → Preferences → Automatic, Light or Dark, a softer dark, and an accent colour.
-- **Sheets** (the cards that slide up) have **Cancel/Done** on the left and **Save/Add** on the right. **Swipe a sheet down** by its handle or title to close it, and press **return** on the keyboard to save.
+- **Sheets** (the cards that slide up) have **Cancel** (or **‹ Back**) on the left and **Save/Add** on the right. A sheet you only look at, such as Edit Home or Categories, has a single **Done** at the top right. **Swipe a sheet down** by its handle or title to close it, and press **return** on the keyboard to save.
 - **Keyboard:** tap an empty part of a sheet to put the keyboard away. ⓘ pop-ups and messages always show above the keyboard.
 - **Going deeper inside a sheet** works like iOS Settings: the next screen slides in with **‹ Back** (or the name of where you came from) on the left. Back, or saving, returns you to the list you came from. Swiping down closes the lot.
 - **Logging a payment:** the round **+** at the bottom right of Home and Spending, within thumb reach. The new-payment sheet also has **Not bought yet? Check if you can afford it**, which opens Can I buy it? with what you typed.
