@@ -1,5 +1,5 @@
 {
- "version": "3.6.0",
- "notes": "Calmer lists and forms, from the UX review:\n• Lighter payment rows: just the category, the account only when it isn't your usual one, and the time only for today.\n• Bills show short account names (e.g. *Big Bank* rather than the full account name).\n• Amounts read more easily: money fields show £12,500 rather than 12500 (you can type either).\n• Account forms are shorter: logo, Wallet card name and card/account numbers sit under More details, opened automatically if you've filled them in.\n• Home explains the day bars while it's still learning your habits.\n• Spending says Import instead of a download icon.\n• Budget groups savings: your goals under *Saving for*, then *Safety net and savings target*.\n• Future reads \"Net worth in 3 years · Nov 2029\" instead of just a date.\n• The \"Did your pay arrive?\" card no longer shows before you've entered your pay.",
+ "version": "3.6.1",
+ "notes": "• Every ⓘ now sits right after the words it explains, on the same line and centred on it. Before, some dropped onto a line of their own (Spending's month total, long labels in Pay rise outlook), sat between two lines (\"Enough until payday?\"), or were pushed to the far edge of section titles (Saving for, Strategies).\n• A new style test (6.info-align) checks every ⓘ on every screen, so this can't slip back.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }
