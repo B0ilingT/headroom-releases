@@ -176,7 +176,7 @@ With the standard layout: **Quick add** (chips for things you buy often), **Comi
 
 ## 📋 Spending
 
-The switch at the top moves between **Transactions** and **Insights**. The import (⬇) and **+** buttons are always at the top.
+The switch at the top moves between **Transactions** and **Insights**. **Import** is at the top right, and the round **+** at the bottom right logs a payment.
 
 ### Transactions
 - **Swipe a payment left** to delete it: a short swipe shows **Delete**, a long swipe deletes straight away. **Undo** appears for a few seconds. After editing a payment, **Undo** puts it back as it was (including any similar payments the edit changed).
@@ -303,7 +303,7 @@ A balance you type in (or a statement import) is the **starting point**. After t
 **Update balances** shows the app's current estimate for each account. Type what your banking apps say and it starts again from your figures. Corrections are **never logged as spending**. If your spending account is more than £5 lower than expected, it asks whether there's anything to log.
 
 ### Logos
-Each account shows its provider's icon (NatWest, Amex, Trading 212, Monzo, Starling, Barclays, Vanguard and about 60 more), guessed from the account name. To use a different one, set **Logo from** on the account to the provider's website (e.g. `chase.co.uk`). Icons are fetched once, from the provider's own site or a favicon service, and stored on your phone.
+Each account shows its provider's icon (NatWest, Amex, Trading 212, Monzo, Starling, Barclays, Vanguard and about 60 more), guessed from the account name. To use a different one, open the account, tap **More details** and set **Logo from** to the provider's website (e.g. `chase.co.uk`). Icons are fetched once, from the provider's own site or a favicon service, and stored on your phone.
 
 ### Trading 212 (automatic)
 Accounts → **+** → **Connect Trading 212**:
@@ -374,7 +374,7 @@ Tools has the things that help you decide, and one **Settings** row for everythi
   - **Automatic capture** and **Home Screen** set-up.
   - **Backup and data** and **Check for updates.**
 
-Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the ⬇ button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
+Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the **Import** button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
 
 ### Can I buy it?
 Also on Home and the widget (`check` parameter).
@@ -596,7 +596,7 @@ Parameter `week` shows the week's figure on the Lock Screen instead; `check` mak
 | **When you pay** | Nothing with Apple Pay and notifications; otherwise **Add** or a quick pick | 5 s |
 | **Before a treat** | **Can I buy it?** | 15 s |
 | **Glance at Home** | Left this week, and anything under *Needs attention* | 10 s |
-| **Every week or two** | **Spending → ⬇ Import**; name anything new in **Payment names** | 2 min |
+| **Every week or two** | **Spending → Import**; name anything new in **Payment names** | 2 min |
 | **Payday** | Confirm pay on Home → **Update** balances → pay off the card | 1 min |
 | **Start of a pay period** | Quick check-up; glance at **Spending → Insights** | 2 min |
 | **Big decision** | **Ask any AI**: Finance or In the future | 2 min |
