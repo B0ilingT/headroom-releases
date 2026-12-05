@@ -104,6 +104,8 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 
 | Card | When | What to do |
 |---|---|---|
+| **Your data was restored** | The app's saved file was damaged when it opened, so it put back the newest good copy | **OK**, or **Backup and data** to restore a different backup. The damaged file is kept in Scriptable's folder |
+| **… went up to £X** | A bill on your statement was a different amount from the one saved | **Update bill** or **Keep £X**. Several together show as one card |
 | **Payday: did £X arrive?** | On payday and a few days after | **Yes**, **Different amount** or **Not yet**. See [payday check](#payday-check) |
 | **Could go overdrawn** | A bill before payday would take a current account below £0 | Shows which bill, when, and how much to move from which account. **Check balances** or **Got it** (hides it for today) |
 | **Realistically £X a week** | Your money can't support your target | **Get back on track**. See [target vs realistic](#weekly-budget-target-vs-realistic) |
@@ -116,6 +118,10 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
 | **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
 | **… trial ends …** | A bill's free trial ends within 3 days | **Keep it** or **I've cancelled it** (removes the bill) |
+| **£X of ISA allowance left** | In the last 50 days of the tax year, with at least £500 of allowance left and savings outside an ISA | **See allowance** or **Not this year** |
+| **Your year in review** | In January, for last year | **See your year** or **Not now** |
+| **A way to save** | Your biggest saving from *Where you could cut*, like spending less at a shop you use a lot | **Ways to save** or **Not now** (hides that tip for 60 days) |
+| **Turn on automatic backups** | Once, if you set up Headroom before backups were on by default | **Turn on** or **Not now** |
 | **Back up your data** | No backup for 30 days, and automatic backups aren't on | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
 | **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
 
@@ -205,7 +211,8 @@ It needs about 3 weeks of logged spending. It's general information worked out f
 | **Habits this week** | Anything you're tracking, against its weekly limit |
 | **Where your money goes** | Monthly split of your **Take-home** (or **Whole salary**, including tax, NI, pension, student loan and ESPP) into bills by type, savings, spending by category and what's left, as % and £ |
 | **Last month in review** | Total spent against the month before and your budget, top categories, biggest purchase, no-spend days, bills out |
-| **Where you could cut** | Halve a habit, eat out less, cancel a subscription, cap a category, pay off card interest, each with a yearly saving |
+| **Your year so far** | A year in review: what you spent and where, top places, lowest and highest months, no-spend days, net worth change and goals reached. Pick an earlier year at the top |
+| **Where you could cut** | Practical ways to save from your own spending, each with a yearly saving: spend less at Amazon and other marketplaces, collect instead of delivery, coffee at home, fewer top-up shops, a discount supermarket, fewer taxis, a limit on in-game spending, sleeping on late-night buys, avoiding bank charges, rotating streaming services, checking phone and broadband deals, plus halving a habit, cancelling a subscription or paying off card interest. Tap one to see the payments behind it |
 | **Running high** | Categories on pace to beat your usual month |
 | **Patterns** | Most expensive day of the week, under-budget streaks, money kept by checking first |
 | **Repeat purchases** | Things you buy over and over. Tap one to **track it as a habit** with a weekly limit and see what cutting back would save |
@@ -349,6 +356,9 @@ You see **when it'll be paid off**, payments left and interest remaining. For a 
 - **Prices I'd sell at:** your own notes. A price, shares, a note, and whether a **limit order** is placed, with what it would give you, the gain and the tax.
 - **Share scheme (ESPP):** mark the holding in "Used for" and set the scheme up in **Budget → Salary**.
 - **Portfolio** (next to Investments): every holding's value, cost and gain.
+
+### ISA allowance
+**Accounts → ISA allowance** shows how much of this tax year's £20,000 you've paid in and what's left until 5 April. It counts transfers into your ISA accounts since 6 April; tap it to add money paid in another way (like a direct debit to the provider). Accounts called *… ISA* are picked up automatically, or set **ISA** in an account's details (Cash, Stocks and shares or Lifetime). It warns if you go over £20,000, over £4,000 in a Lifetime ISA, or (from 6 April 2027, if you're under 65) over £12,000 in cash ISAs. Near the end of the tax year, Home reminds you if allowance is left and you have savings outside an ISA.
 
 ### Money owed to you
 - **Split a payment:** open the expense → **Someone owes me part of this** → person → **Half**, or their share. Only your share counts as spending; the account still shows the full amount.
@@ -562,11 +572,11 @@ About **2,000 UK shops, services and bill payees** are recognised automatically 
 | Item | What's there |
 |---|---|
 | **Preferences** | **Appearance**: Automatic, Light or Dark, a softer grey dark, and nine accent colours, applied straight away. **Text size**: Automatic follows your iPhone's text size (Display & Brightness → Text Size) up to 120%, or choose Standard, Large (110%) or Larger (120%). Also read my calendar and your Anthropic API key (iOS Keychain). Hours a week and "anything else" for AI prompts are in **About you** |
-| **Backup and data** | **Automatic backups**: off unless you turn it on. Once a week, when you open the app, a dated copy goes to *iCloud Drive → Scriptable → Headroom data backups*; the newest 8 are kept, and **Restore from an automatic backup** lists them by date (tap twice to restore; what's there now is saved first). · **Copy diagnostics** for reporting a problem: versions, which features are on, counts and recent errors, never amounts or names. · **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
+| **Backup and data** | **Automatic backups**: on for new installs (earlier users get a one-tap card on Home). Once a week, when you open the app, a dated copy goes to *iCloud Drive → Scriptable → Headroom data backups*; the newest 8 are kept, and **Restore from an automatic backup** lists them by date (tap twice to restore; what's there now is saved first). · **Go back to an earlier version**: every update keeps the version it replaced; pick one and tap twice to switch back (your data isn't touched) · **Copy diagnostics** for reporting a problem: versions, which features are on, counts and recent errors, never amounts or names. · **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
 
 The app version and a link to the repo are at the bottom.
 
-**Privacy in one line:** everything lives in one file on your phone (plus weekly copies in your own iCloud Drive, only if you turn automatic backups on). The app only goes online for:
+**Privacy in one line:** everything lives in one file on your phone (plus weekly copies in your own iCloud Drive while automatic backups are on). The app only goes online for:
 - share prices (Yahoo Finance)
 - provider logos (the provider's own site or a favicon service, once per provider)
 - your Trading 212 account, if connected (read-only, straight to Trading 212)
@@ -606,6 +616,18 @@ Parameter `week` shows the week's figure on the Lock Screen instead; `check` mak
 ---
 
 ## ❓ FAQ and troubleshooting
+
+<details>
+<summary><b>An update won't start</b></summary>
+
+The "Headroom couldn't start" message offers **Go back to version …**, which puts back the version you had before. Open Headroom again and you're on the old version with your data as it was. You can also switch from **Tools → Settings → Backup and data → Go back to an earlier version**.
+</details>
+
+<details>
+<summary><b>"Your data was restored"</b></summary>
+
+Headroom checks its saved file every time it opens. If the file was damaged (for example the phone switched off mid-save), it puts back the newest good copy: the one it keeps each time it opens, the one from before your last restore, or your latest automatic iCloud backup. Anything logged after that copy may need adding again. The damaged file is kept in Scriptable's folder.
+</details>
 
 <details>
 <summary><b>A balance looks wrong</b></summary>
