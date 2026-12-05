@@ -1,5 +1,5 @@
 {
- "version": "3.11.0",
- "notes": "• Updates restart Headroom by themselves. After Update now, Headroom downloads the new version and opens straight into it, with a short *Updated to Headroom …* message. No more closing it and opening it again. This works from the next update after this one: updating *to* 3.11.0 still asks you to reopen once, because the old version does that install.\n• The \"Updated\" message now shows the version number it installed (it was blank before).\n• If a new version can't take over (for example going back to an older one), Headroom carries on and asks you to reopen it, as before. Nothing you did just before updating is lost either way.\n• New test: installs a newer copy while the app is open and checks it takes over the same screen, logs nothing twice, keeps saving, and falls back safely.",
+ "version": "3.11.1",
+ "notes": "• Check for updates says when you're up to date. The line under the button now reads *Up to date (version)* after a check, as well as the short message.\n• No more offering a version you've already installed. After an update that needs a reopen, checking again (or Home) no longer says that same version is available. It says it's installed and to close and reopen Headroom.\n• New checks in the update test for both.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }
