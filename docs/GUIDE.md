@@ -116,6 +116,7 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **Is £X in your spending account?** | Once a week, if you haven't checked your balance | **Yes** keeps the app's figure, **No, update** opens Update balances, **Later** asks again in 3 days. Catches cash, missed captures and refunds before they skew what's left |
 | **Ahead of your usual pace** | This week's spending is well above what you usually spend by the same day (at least 25% and £15 more, compared with your last 3 to 6 weeks) | **See this week** or **OK** (quiet for the rest of the week) |
 | **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
+| **Your weekly check-in** | From Monday, once a week, after a week with at least 3 payments | **Start** opens the check-in (about a minute), **Not this week** hides it until next Monday. See [weekly check-in](#weekly-check-in) |
 | **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
 | **… trial ends …** | A bill's free trial ends within 3 days | **Keep it** or **I've cancelled it** (removes the bill) |
 | **£X of ISA allowance left** | In the last 50 days of the tax year, with at least £500 of allowance left and savings outside an ISA | **See allowance** or **Not this year** |
@@ -124,6 +125,15 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **Turn on automatic backups** | Once, if you set up Headroom before backups were on by default | **Turn on** or **Not now** |
 | **Back up your data** | No backup for 30 days, and automatic backups aren't on | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
 | **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
+
+### Weekly check-in
+A minute's look back at last week, offered on Home each Monday (never as a notification). It shows:
+
+- **What you spent** last week (Monday to Sunday) against your weekly budget, and how many weeks in a row you've checked in.
+- **How it went:** the category most went on, how the week compares with a usual week (the middle of your previous four), anything well above usual (at least half as much again and £20 more), your biggest payment, and days with no spending.
+- **Up to 5 payments to check:** recent payments the app filed as a best guess or left under Other. Tap **Yes, …** to confirm a guess, a category to file it, **Leave as other**, or **Something else** to open the payment. Other payments from the same shop follow your choice, just as when you change one yourself. Payments you've already chosen a category for, bills and transfers are never asked about.
+
+**Done** puts it away until next Monday. **Later** just closes it, and the card stays on Home.
 
 ### Your money
 Two figures: **Enough until payday?** (Yes, with what's spare, or how much you're short) and **After payday** (with the date). Tap **How it adds up** for the breakdown below, and ⓘ on either figure for what it includes.

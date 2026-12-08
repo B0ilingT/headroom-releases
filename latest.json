@@ -1,5 +1,5 @@
 {
- "version": "3.11.1",
- "notes": "• Check for updates says when you're up to date. The line under the button now reads *Up to date (version)* after a check, as well as the short message.\n• No more offering a version you've already installed. After an update that needs a reopen, checking again (or Home) no longer says that same version is available. It says it's installed and to close and reopen Headroom.\n• New checks in the update test for both.",
+ "version": "3.12.0",
+ "notes": "• A weekly check-in on Home. Each Monday a card offers a one-minute look back at last week: what you spent against your budget, where most of it went, how it compares with a usual week, anything well above usual, your biggest payment and your no-spend days.\n• Confirm payments in one tap. The check-in lists up to 5 recent payments the app guessed or left under Other. Tap Yes to confirm a guess or pick a category; other payments from the same shop follow.\n• Done puts it away until next week and counts towards a *weeks in a row* streak. Not this week skips it. No notifications, as always.\n• The *£X left from last week* card's button now reads Move to goal (the goal is named just above it), so it fits on one line.\n• New test: tests/ui/weekly_checkin.py. The check-in is also in the layout, style and every-sheet checks.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }
