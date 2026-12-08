@@ -115,6 +115,7 @@ Anything that needs you shows here, and only when it's relevant. The two most im
 | **New pay period: quick check-up?** | Start of each pay period | Runs back through setup with your answers filled in |
 | **Is £X in your spending account?** | Once a week, if you haven't checked your balance | **Yes** keeps the app's figure, **No, update** opens Update balances, **Later** asks again in 3 days. Catches cash, missed captures and refunds before they skew what's left |
 | **Ahead of your usual pace** | This week's spending is well above what you usually spend by the same day (at least 25% and £15 more, compared with your last 3 to 6 weeks) | **See this week** or **OK** (quiet for the rest of the week) |
+| **£X for your goals this month** | In the first 10 days after payday, when a goal is paid from your savings transfer or weekly budget | Lists each goal's amount for the month (never more than is left). **Done** adds each amount to its goal; for goals from your weekly budget it also records the move from your spending account into savings or the goal's own account (move it in your bank too). **Not this month** hides it until next payday |
 | **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
 | **Your weekly check-in** | From Monday, once a week, after a week with at least 3 payments | **Start** opens the check-in (about a minute), **Not this week** hides it until next Monday. See [weekly check-in](#weekly-check-in) |
 | **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
@@ -285,6 +286,9 @@ Budget → **Bills calendar**: a month grid with a dot for each bill (red), payd
 
 ### Saving for
 - **Goals:** a target, what's saved, and an optional date or monthly amount. Each shows %, the monthly amount needed and when you'll get there, plus whether all your goals fit inside your savings transfer.
+- **Paid from:** each goal says where its money comes from. **Savings transfer** uses the transfer you already make, so your weekly budget doesn't change (Headroom says if your goals need more than the transfer). **Weekly budget** takes the goal's monthly amount off what you can afford, so with an automatic weekly budget it goes down to match; with a fixed one Headroom tells you if you'd be short. **Only what I add** changes nothing until you add money. Goals from before 3.13.0 start on Only what I add. If you choose a source without a date or monthly amount, the suggested pace is saved as the monthly amount so your budget stays steady.
+- **Kept in:** link a goal to a savings account, pot or investment account and its progress is that account's balance. *Saved so far* and *Add money* are hidden; money you put toward the goal (last week's leftover, a lump sum, money on its way, payday) is recorded as a move into that account. Choosing *No account* keeps the balance as the goal's progress.
+- **Where your money goes** shows goals paid from your weekly budget as *Savings goals*, and the ⓘ on *You can afford* includes them.
 - **Emergency fund** and **Savings goal:** your targets, with progress. Tap either to change them. The savings goal counts everything outside your pension.
 
 ---
