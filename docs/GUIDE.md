@@ -100,7 +100,7 @@ Below the week card, Home shows the cards you choose. Tap **Edit Home** at the b
 Left this week and anything that needs your attention always come first, so the point of Home (this week's money) never moves.
 
 ### Needs attention
-Anything that needs you shows here, and only when it's relevant. The two most important show; any others fold into **N more suggestions**. Each card is a short title, one line, an ⓘ for the detail, and buttons. Nothing else in the app nags you, and there are no notifications.
+Anything that needs you shows here, and only when it's relevant. One shows at a time, so Home stays quick to read; the rest fold into **N more suggestions**. Only things that can't wait (an update, running low, finishing set-up, data put back) can make it two. Each card is a short title, one line, an ⓘ for the detail, and buttons. Nothing else in the app nags you, and there are no notifications.
 
 | Card | When | What to do |
 |---|---|---|
@@ -155,7 +155,7 @@ Two figures: **Enough until payday?** (Yes, with what's spare, or how much you'r
 - **Not yet:** asks again tomorrow.
 
 ### Also on Home
-With the standard layout: **Quick add** (chips for things you buy often), **Coming up** (bills, payday, card payments and plans in the next two weeks) and **Recent** (**See all** opens Spending).
+With the standard layout: **Quick add** (headed *Tap to log again*: one tap logs something you buy often, and the message tells you what's left this week), **Coming up** (bills, payday, card payments and plans in the next two weeks) and **Recent** (**See all** opens Spending).
 
 ---
 
@@ -163,7 +163,7 @@ With the standard layout: **Quick add** (chips for things you buy often), **Comi
 
 | Way | How |
 |---|---|
-| **+ / Add** | Home or Spending → amount, category, name → **Add** (or press return) |
+| **+ / Add** | Home or Spending → amount, name → **Add** (or press return). The category is picked from the name; tap one to change it |
 | **Quick picks** | Tap a chip on Home |
 | **Apple Pay** | Automatic with the Wallet automation ([CAPTURE.md](CAPTURE.md)) |
 | **Bank notifications** | Automatic from NatWest and Amex app notifications ([CAPTURE.md](CAPTURE.md#3-bank-app-notifications-natwest-amex)) |
@@ -175,7 +175,11 @@ With the standard layout: **Quick add** (chips for things you buy often), **Comi
 > 🛡️ **Duplicate guard:** if you add an amount that's already logged in the last 3 hours (e.g. Apple Pay already caught it), the app tells you. Tap **Add** again to log it anyway.
 
 ### The expense screen
-- **Amount, category, name, account, date.**
+- **Amount, then *What was it?*** As you type, payments you've logged before appear underneath (*Coffee Corner £3.20*). Tap one to fill in the name, amount, category and account, then **Add**.
+- **Category:** picked for you from the name. Tap one to change it; its finer choices (*Takeaway*, *Coffee*…) appear once there's a category.
+- **Account, date** and, near a plan, **For a plan**.
+- After adding, the message says what's left this week.
+- **More options** (for a new payment) holds the rarer choices below. When you open a payment you've already logged, they're all shown.
 - **Refund or money back:** turn it on for a refund or a friend paying you back for something. It gives the money back to this week (and shows as **+£** in green).
 - **Spending / Card payment / Transfer / Ignore:**
   - **Spending** counts towards your budget.
