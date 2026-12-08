@@ -301,6 +301,8 @@ Budget → **Bills calendar**: a month grid with a dot for each bill (red), payd
 
 Grouped as **what you have** (bank accounts, investments, pensions), **what you owe** (credit cards, loans), then **who owes you** and your **credit score**. Net worth and **Update balances** are at the top; opening Update balances also refreshes share prices and connected accounts. **+** at the top adds anything: a bank account, credit card, loan, investment, pension, Trading 212, a share sale, money on its way, or money someone owes you. Sections only show once they have something in them, and you can have as many cards, pensions and accounts as you like.
 
+**Money you can't touch yet** sits under net worth, with a switch for each: **Pensions** (plus any account marked *Locked away*) and **ESPP not bought yet** (money taken from your pay in the current share scheme buying period). Switch one off to leave it out of the net worth total; they work separately and stay as you left them.
+
 The switch at the top moves between **Now** and **Future**. Future is where [Strategies](#strategies) live: a projection of every account, with and without the moves you're planning.
 
 **Connected accounts** update themselves. Trading 212 is the only one so far. Banks and credit cards can't connect this way: UK banks only share live balances through regulated Open Banking services.
@@ -309,7 +311,7 @@ The switch at the top moves between **Now** and **Future**. Future is where [Str
 | Type | Notes |
 |---|---|
 | **Current account** | Pay and bills go to one ("Bills and pay go here"); one can be your everyday spending account |
-| **Savings** | Mark one as your **emergency fund**. Add its **interest rate** so inflation and projections use it |
+| **Savings** | Mark one as your **emergency fund**. Add its **interest rate** so inflation and projections use it. Savings, investments and shares can be marked **Locked away** (e.g. a fixed-term bond) so they're grouped with pensions in the net worth switches |
 | **Credit card** | See [Credit cards](#credit-cards) |
 | **Loan or finance** | See [Loans](#loans) |
 | **Shares or fund with a ticker** | Live prices, purchases, sales, sell prices |
@@ -373,6 +375,7 @@ You see **when it'll be paid off**, payments left and interest remaining. For a 
 - **Sales:** the same fields. Gains use **average cost** (HMRC's section 104 pool), with your £3,000 tax-free allowance used this tax year and an estimated **Capital Gains Tax** at 18% / 24%.
 - **Prices I'd sell at:** your own notes. A price, shares, a note, and whether a **limit order** is placed, with what it would give you, the gain and the tax.
 - **Share scheme (ESPP):** mark the holding in "Used for" and set the scheme up in **Budget → Salary**.
+- **ESPP, buying now:** during a buying period, Investments shows a locked row with the purchase date, what's gone in from your pay so far, and about how many shares you'd get and what they'd be worth at today's price with your discount (and lookback, if you've added the start price). It isn't yours until the purchase date. Tap it for the full share scheme maths.
 - **Portfolio** (next to Investments): every holding's value, cost and gain.
 
 ### ISA allowance
