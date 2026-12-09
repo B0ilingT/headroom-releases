@@ -4,7 +4,7 @@
 
 A private budgeting app for iPhone that runs inside [Scriptable](https://scriptable.app). It shows what's left to spend this week, helps you set a weekly allowance that fits your pay and bills, and keeps you to it. No account, no server and no bank login: everything stays on your phone.
 
-**Version 3.16.0**
+**Version 3.17.0**
 
 ## Your data stays on your iPhone
 

@@ -36,7 +36,7 @@ The first time you open the app, set-up asks for just your pay, then shows your 
 | Step | What you enter |
 |---|---|
 | **Welcome** | What the app does, and that your data stays on your iPhone. **Try it first with example data** opens a demo (nothing is saved; **Set up mine** leaves it). **Skip** if you'd rather set things up yourself |
-| **Your pay** | Salary before tax, payday and what happens when payday falls on a weekend |
+| **Your pay** | Salary before tax, payday and what happens when payday falls on a weekend or bank holiday |
 | **Deductions** | Pension %, salary sacrifice, student loan plan, share scheme (ESPP) % |
 | **Accounts** | Current balances for your accounts (current, savings, cards) |
 | **Bills** | Your regular bills and subscriptions |
@@ -56,7 +56,7 @@ Each tab covers one job, so everything for that job is in one place:
 |---|---|---|
 | 🏠 **Home** | *How am I doing this week, and does anything need me?* | Left this week, quick actions, everything needing attention, your money right now, coming up, recent |
 | 📋 **Spending** | *Where has my money gone?* | **Transactions** (search, filters, every payment) and **Insights** (trends, habits, breakdown, where to cut), switched at the top |
-| 📅 **Budget** | *What's the plan for the month?* | Weekly budget (with the realistic figure inside it), budget check-up, pay, payday extras, bills, plans, savings goals and targets, top to bottom in that order |
+| 📅 **Budget** | *What's the plan for the month?* | Your weekly budget (the realistic figure when it's lower, with your target under it), budget check-up, pay, payday extras, bills, plans, savings goals and targets, top to bottom in that order |
 | 🏦 **Accounts** | *What do I have and what do I owe?* | **Now:** net worth, bank accounts, investments, pension, cards, loans, money owed to you and your credit score. **Future:** strategies, where your money will be, and the assumptions behind it (growth, pay rise, inflation) |
 | 🧰 **Tools** | *Help me decide, or change a setting* | **Before you spend:** Can I buy it?, Ask any AI, lump sum planner, bonus calculator. **Settings:** About you, Payments and categories, Preferences, Backup and data |
 
@@ -81,7 +81,7 @@ The ring on the right of the week card shows how much of this week's money is st
 
 The big number is your **weekly budget minus what you've spent and what's already planned** this week. Weeks run Monday to Sunday.
 
-**Realistic if lower:** if your real balances can't cover your target, Left this week shows what they do cover instead, and says so. "What they cover" means your money until the payday after next, after bills, savings and card payments, spread over the weeks (the same figure as **Realistically £X a week**). Your target doesn't change. To always show the target, go to **Budget → Weekly allowance → Left to spend shows → My target**. The lock-screen widget uses the same figure.
+**Realistic if lower:** if your real balances can't cover your target, Left this week shows what they do cover instead, and says so. "What they cover" means your money until the payday after next, after bills, savings and card payments, spread over the weeks (the same figure as **Realistically £X a week**). Your target doesn't change. To always use the target, go to **Budget → Weekly budget → Budget you use → My target**. The lock-screen widget uses the same figure.
 
 - **The bar:** the solid part is spent, the lighter part is planned.
 - **The day columns:** what you spent each day. The line on each column is that day's amount to spend, and a red column means you went over it. A dot marks a day with a plan. **Tap a day** to see its payments, how far over or under you were, and to add one to that day.
@@ -239,8 +239,15 @@ It needs about 3 weeks of logged spending. It's general information worked out f
 
 One page, in the order a month works: what you can spend, what comes in, what goes out, what's planned, what you're saving for.
 
-### Spending money each month
-Take-home − bills − savings − money set aside for plans, against what your weekly budget costs per month. It shows **spare** or **short**, and in Fixed mode offers to switch to the automatic figure.
+### Your weekly budget
+The card at the top leads with the weekly budget you actually use:
+- **When your money can't cover your target**, it's the realistic figure, *what your money allows until* the payday after next (see below). Home, Left this week and the widget use the same figure.
+- **When it can**, it's your target, and it says *Your target fits your money*.
+- **During a back-on-track plan**, it's the plan's figure until the plan ends.
+
+Under it:
+- **Target budget:** your automatic or fixed target. Its ⓘ has the normal-month sum: take-home − bills − savings − money set aside for plans and goals, against what the target costs per month, and whether that leaves money **spare** or **short**. In Fixed mode a button offers the automatic figure as your target.
+- **Spending lately:** what you've really spent a week over the last 4 full weeks, in red if it's more than your budget. It also counts money that went out filed under *Bills & transfers* but isn't one of your bills, card payments or transfers (it says how much), because those payments come off nothing else. If they're really spending, change their category; if they're bills, add them to your bills.
 
 ### Weekly budget, target vs realistic
 - **Weekly budget** is your **target**:
@@ -249,6 +256,7 @@ Take-home − bills − savings − money set aside for plans, against what your
   - **Carry over between weeks:** Overspending (default), Over and under, or Off. Resets on payday.
   - **Weekly top-up:** if you move your weekly budget to a separate spending account every Monday, turn this on and both balances stay right.
   - **Learning from your spending:** every week it looks at the last 4 and suggests a better figure (on Home). **Apply automatically** makes the change and lets you undo.
+  - **Budget you use:** **Realistic if lower** (default) makes the realistic figure your weekly budget whenever it's below your target. **My target** always uses the target.
 - **Realistic weekly budget** is what you can actually spend each week until the payday after next:
 
   > Yours until payday + next pay − card payoff so far − savings transfer − bills until the payday after next − plans with money set aside, divided by the weeks remaining
@@ -259,7 +267,7 @@ Take-home − bills − savings − money set aside for plans, against what your
 - **Budget check-up:** a quick run through pay, deductions, balances, bills and weekly money, ending with a recommended allowance.
 
 ### Pay
-- **Paid on the…:** the day, and earlier or later if it's a weekend.
+- **Paid on the…:** the day, and the working day before (or after) if it falls on a weekend or an England and Wales bank holiday, for example Christmas, Easter or a May bank holiday.
 - **Paid on a different day, just once** (same screen): pick the month's payday and the date you're actually paid, e.g. an early Christmas payday. Your pay period, Left to spend, bills, plans, Home and the widget all use the new date for that month only, then go back to your normal day. Budget shows "moved from…" next to the date, and **Move back** undoes it. The date has to be in the same month.
 - **Salary:** gross salary, pension %, salary sacrifice, student loan plan (1, 2, 4, 5 or postgraduate), ESPP settings and an optional payslip figure. Shows a **monthly estimate for the 2026/27 tax year** and your **recent pay**.
 - **Savings transfer:** how much moves to savings on payday.
@@ -294,7 +302,7 @@ Budget → **Bills calendar**: a month grid with a dot for each bill (red), payd
 - **Kept in:** link a goal to a savings account, pot or investment account and its progress is that account's balance. *Saved so far* and *Add money* are hidden; money you put toward the goal (last week's leftover, a lump sum, money on its way, payday) is recorded as a move into that account. Choosing *No account* keeps the balance as the goal's progress.
 - **Earmark money:** goals can take a share of the money you already have, even before it covers the whole cost (say £1,000 of an £8,000 car deposit). At the top of *Saving for*, **Free to earmark** splits the money you can use into your safety net (green), what's earmarked for goals (orange) and what's free. *Money you can use* is your net worth outside pensions, accounts marked *Locked away* and the share scheme's buying period, so money you can't touch is never earmarked. Your emergency fund target is kept back as the safety net. Each goal earmarks its *Saved or earmarked* figure, or the balance of the account it's kept in (goals sharing a pot share its balance; never more than the goal costs). **Earmark money for goals** opens one sheet to set every goal at once, with the free amount updating as you type; in a goal, **Earmark from free money** fills in as much as is free. Earmark more than you have and Headroom says so in orange: you can still save it, but those goals are counting on money you don't have yet. Accounts shows the same summary under *Earmarked for goals*.
 - **Is it a good idea?** Every goal gets a plain read from your own numbers, live as you type: **Looks affordable** (green), **Doable, with care** (orange) or **Worth a rethink** (red), with the reasons. It checks whether what's earmarked is really free, whether your emergency fund is full (or has a target at all), card debt you're paying interest on, how many weeks or months of take-home pay it costs, how long it takes at the goal's monthly amount (over 2 years is orange, over 4 is red), whether that pace fits your savings transfer and spare money, and whether you could pay the rest today from free money. Anything to sort first also shows in orange under the goal in the list. A rough guide, not financial advice.
-- **Where your money goes** shows goals paid from your weekly budget as *Savings goals*, and the ⓘ on *You can afford* includes them.
+- **Where your money goes** shows goals paid from your weekly budget as *Savings goals*, and the ⓘ on *Target budget* includes them.
 - **Emergency fund** and **Savings goal:** your targets, with progress. Tap either to change them. The savings goal counts everything outside your pension.
 
 ---
@@ -703,7 +711,7 @@ No. Data is stored separately from the script. Paste the new version over the ol
 <details>
 <summary><b>Why is my realistic budget so low?</b></summary>
 
-Tap it in **Budget** to see the whole sum. Common causes: a big card balance coming out of the next pay, bills before the payday after next, or a plan with money set aside. **Get back on track** spreads it over 1 to 3 months.
+Tap it in **Budget** to see the whole sum. Common causes: a big card balance coming out of the next pay, bills before the payday after next, a plan with money set aside, or an early payday (like an early Christmas payday) that has to last longer than a normal month. **Get back on track** spreads it over 1 to 3 months.
 </details>
 
 <details>
