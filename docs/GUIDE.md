@@ -257,7 +257,7 @@ Under it:
   - **Weekly top-up:** if you move your weekly budget to a separate spending account every Monday, turn this on and both balances stay right.
   - **Learning from your spending:** every week it looks at the last 4 and suggests a better figure (on Home). **Apply automatically** makes the change and lets you undo.
   - **Budget you use:** **Realistic if lower** (default) makes the realistic figure your weekly budget whenever it's below your target. **My target** always uses the target.
-- **Realistic weekly budget** is what you can actually spend each week until the payday after next:
+- **What your money allows** (the *Realistic weekly budget*) is what you can actually spend each week until the payday after next:
 
   > Yours until payday + next pay − card payoff so far − savings transfer − bills until the payday after next − plans with money set aside, divided by the weeks remaining
 
