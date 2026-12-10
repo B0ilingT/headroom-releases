@@ -309,7 +309,9 @@ Budget → **Bills calendar**: a month grid with a dot for each bill (red), payd
 
 ## 🏦 Accounts
 
-Grouped as **what you have** (bank accounts, investments, pensions), **what you owe** (credit cards, loans), then **who owes you** and your **credit score**. Net worth and **Update balances** are at the top; opening Update balances also refreshes share prices and connected accounts. **+** at the top adds anything: a bank account, credit card, loan, investment, pension, Trading 212, a share sale, money on its way, or money someone owes you. Sections only show once they have something in them, and you can have as many cards, pensions and accounts as you like.
+Grouped as **what you have** (bank accounts, investments, pensions), **what you owe** (credit cards, loans), then **who owes you** and your **credit score**. Net worth and **Update balances** are at the top; opening Update balances also refreshes share prices and connected accounts. A Trading 212 account is shown there but not typed over, because its next sync would replace it. Typing a new value for a pie starts it again from that value, and prices then move it from there.
+
+Every figure built from your balances moves together: change a balance anywhere (Update balances, the account itself, a bank notification, a statement, prices, Trading 212, logging a payment) and net worth, the net worth line, Home, earmarking, goals and the Home Screen widget all show the new figure straight away. The small line under net worth is the last year outside pensions. **+** at the top adds anything: a bank account, credit card, loan, investment, pension, Trading 212, a share sale, money on its way, or money someone owes you. Sections only show once they have something in them, and you can have as many cards, pensions and accounts as you like.
 
 **Money you can't touch yet** sits under net worth, with a switch for each: **Pensions** (plus any account marked *Locked away*) and **ESPP not bought yet** (money taken from your pay in the current share scheme buying period). Switch one off to leave it out of the net worth total; they work separately and stay as you left them.
 
