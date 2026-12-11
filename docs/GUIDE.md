@@ -119,6 +119,7 @@ Anything that needs you shows here, and only when it's relevant. One shows at a 
 | **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
 | **Your weekly check-in** | From Monday, once a week, after a week with at least 3 payments | **Start** opens the check-in (about a minute), **Not this week** hides it until next Monday. See [weekly check-in](#weekly-check-in) |
 | **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
+| **Claimed … for this payday?** | Up to 14 days before payday, if you've set up money you claim back through your pay (Budget → Salary) | **Yes, claimed** (your expected pay includes it, after tax if it's taxed) or **Not this month** |
 | **… trial ends …** | A bill's free trial ends within 3 days. Nothing is counted for the bill until its trial ends | **Keep it** or **I've cancelled it** (removes the bill) |
 | **£X of ISA allowance left** | In the last 50 days of the tax year, with at least £500 of allowance left and savings outside an ISA | **See allowance** or **Not this year** |
 | **Your year in review** | In January, for last year | **See your year** or **Not now** |
@@ -269,7 +270,7 @@ Under it:
 ### Pay
 - **Paid on the…:** the day, and the working day before (or after) if it falls on a weekend or an England and Wales bank holiday, for example Christmas, Easter or a May bank holiday.
 - **Paid on a different day, just once** (same screen): pick the month's payday and the date you're actually paid, e.g. an early Christmas payday. Your pay period, Left to spend, bills, plans, Home and the widget all use the new date for that month only, then go back to your normal day. Budget shows "moved from…" next to the date, and **Move back** undoes it. The date has to be in the same month.
-- **Salary:** gross salary, pension %, salary sacrifice, student loan plan (1, 2, 4, 5 or postgraduate), ESPP settings and an optional payslip figure. Shows a **monthly estimate for the 2026/27 tax year** and your **recent pay**.
+- **Salary:** gross salary, pension %, salary sacrifice, student loan plan (1, 2, 4, 5 or postgraduate), ESPP settings (including which payday the tax on the shares' gain comes from: the app takes its estimate off that payday) and an optional payslip figure. **Claimed back through your pay:** an allowance or benefit your employer pays with your pay when you claim it, its monthly amount and whether it's taxed; on each payday you say you've claimed it for, it's added to your expected pay. Shows a **monthly estimate for the 2026/27 tax year** and your **recent pay**.
 - **Savings transfer:** how much moves to savings on payday.
 - **Payday extras:** bonuses, share scheme purchases and sales, benefits or expenses paid back. *Shares bought* adds to your holding, *shares sold* records a sale, and cash extras add to that payday's pay.
 
