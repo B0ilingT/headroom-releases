@@ -119,12 +119,12 @@ Anything that needs you shows here, and only when it's relevant. One shows at a 
 | **£X left from last week** | Early in the week, when you finished last week under budget and have a goal or savings account | **Move to …** adds it to the goal and records a transfer to savings (move it in your bank too); **Keep it** leaves it to carry |
 | **Your weekly check-in** | From Monday, once a week, after a week with at least 3 payments | **Start** opens the check-in (about a minute), **Not this week** hides it until next Monday. See [weekly check-in](#weekly-check-in) |
 | **… is nearly at its limit** | A monthly category limit reaches 90%, and again if it goes over | **OK** or **Change limit** |
-| **… trial ends …** | A bill's free trial ends within 3 days | **Keep it** or **I've cancelled it** (removes the bill) |
+| **… trial ends …** | A bill's free trial ends within 3 days. Nothing is counted for the bill until its trial ends | **Keep it** or **I've cancelled it** (removes the bill) |
 | **£X of ISA allowance left** | In the last 50 days of the tax year, with at least £500 of allowance left and savings outside an ISA | **See allowance** or **Not this year** |
 | **Your year in review** | In January, for last year | **See your year** or **Not now** |
 | **A way to save** | Your biggest saving from *Where you could cut*, like spending less at a shop you use a lot | **Ways to save** or **Not now** (hides that tip for 60 days) |
 | **Turn on automatic backups** | Once, if you set up Headroom before backups were on by default | **Turn on** or **Not now** |
-| **Back up your data** | No backup for 30 days, and automatic backups aren't on | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
+| **Back up your data** | No backup of either kind (an export or an automatic one) for 30 days | **Back up**, **Automatic** (turn on weekly iCloud Drive backups) or **Later** |
 | **Add Headroom to your Home Screen** | Once, after setup | **Show me** or **Not now**. Also in Preferences → Home Screen |
 
 ### Weekly check-in
@@ -282,7 +282,7 @@ Under it:
 Budget → **+** → **Monthly limit for a category**. Pick a category and an amount (it shows your 3-month average to help). Budget lists each limit with a bar: green when on course, orange when you're on course to go over, red when over. Home tells you once at 90% and once if you go over.
 
 ### Trips and holidays
-Budget → **+** → **Trip or holiday**: name, dates and a budget. Everything you spend between those dates comes out of the trip instead of your weekly budget; bills carry on as normal. While you're away, Home shows what's left and roughly how much a day.
+Budget → **+** → **Trip or holiday**: name, dates and a budget (needed, since the trip's spending comes out of it). Everything you spend between those dates comes out of the trip instead of your weekly budget; bills carry on as normal. While you're away, Home shows what's left and roughly how much a day.
 
 ### Bills calendar
 Budget → **Bills calendar**: a month grid with a dot for each bill (red), payday (green), plan (blue) and trip (orange). Tap a day to jump to it in the list below; swipe between months with the arrows.
@@ -615,7 +615,7 @@ About **3,600 UK shops, services and bill payees** are recognised automatically 
 | Item | What's there |
 |---|---|
 | **Preferences** | **Appearance**: Automatic, Light or Dark, a softer grey dark, and nine accent colours, applied straight away. **Text size**: Automatic follows your iPhone's text size (Display & Brightness → Text Size) up to 120%, or choose Standard, Large (110%) or Larger (120%). Also read my calendar and your Anthropic API key (iOS Keychain). Hours a week and "anything else" for AI prompts are in **About you** |
-| **Backup and data** | **Automatic backups**: on for new installs (earlier users get a one-tap card on Home). Once a week, when you open the app, a dated copy goes to *iCloud Drive → Scriptable → Headroom data backups*; the newest 8 are kept, and **Restore from an automatic backup** lists them by date (tap twice to restore; what's there now is saved first). · **Go back to an earlier version**: every update keeps the version it replaced; pick one and tap twice to switch back (your data isn't touched) · **Copy diagnostics** for reporting a problem: versions, which features are on, counts and recent errors, never amounts or names. · **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
+| **Backup and data** | The row in Settings shows your latest backup of either kind. **Automatic backups**: on for new installs (earlier users get a one-tap card on Home). Once a week, when you open the app, a dated copy goes to *iCloud Drive → Scriptable → Headroom data backups*; the newest 8 are kept, and **Restore from an automatic backup** lists them by date (tap twice to restore; what's there now is saved first). · **Go back to an earlier version**: every update keeps the version it replaced; pick one and tap twice to switch back (your data isn't touched) · **Copy diagnostics** for reporting a problem: versions, which features are on, counts and recent errors, never amounts or names. · **Export everything** (a full JSON backup; save it to iCloud Drive) or copy it to the clipboard · **Export payments as CSV** for a spreadsheet: date, name, amount paid, your share, category, bill type, type, account, statement text · **Restore** from a backup file or pasted text (replaces what's in the app) · **Erase all data** (tap twice) |
 
 The app version and a link to the repo are at the bottom.
 
