@@ -557,18 +557,22 @@ Builds a detailed, ready-made question from your real numbers. **Copy prompt** a
 |---|---|---|
 | **Buy now** | "Can I afford this today?" | What and price |
 | **Finance** | Car finance, phone contracts, anything on credit | Price, **deposit**, **months**, **APR**, PCP **final payment**, the dealer's **monthly quote**. It works out the monthly payment and total cost |
-| **In the future** | "Can I buy a car next June?" | **When**, include **ESPP purchases**, include **selling at your sell price**, **expected bonus** |
+| **Future** | "Can I buy a car next June?" | **When**, include **ESPP purchases**, include **selling at your sell price**, **expected bonus** |
+| **Everything** | Not a purchase: a complete picture of your money for an AI to look over | Your own question (optional). Without one it asks for an honest overview and what to prioritise |
 
 **Every prompt includes:**
 - salary, take-home and deductions
 - accounts, cards (limit, APR, 0% deals) and loans
+- net worth as Accounts shows it, and the money you can actually use
+- your share scheme: the buying period now, the money locked in it, what it should buy, and the planned purchases over the next year
+- money on its way to you
 - bills by type and your budget
 - the payday breakdown and realistic weekly figure
 - average spending by category
-- goals, plans and wait list
+- goals (with what's earmarked and free), trips, plans and wait list
 - credit score and money owed to you
 
-The future mode adds a forecast of savings, spare money, ESPP shares, bonus after tax, loans that finish, and goals and plans due. You can edit the text before copying.
+**Everything** also adds a normal month (take-home, bills, saving, money put aside, left over), this month's spending by category, how your pay splits, and what the app flags in Insights. The future mode adds a forecast of savings, spare money, ESPP shares, bonus after tax, loans that finish, and goals and plans due. You can edit the text before copying.
 
 ### Bonus and shares calculator
 Two separate tabs, so the bonus and your shares never look linked.
@@ -650,7 +654,7 @@ Parameter `week` shows the week's figure on the Lock Screen instead; `check` mak
 | **Every week or two** | **Spending → Import**; name anything new in **Payment names** | 2 min |
 | **Payday** | Confirm pay on Home → **Update** balances → pay off the card | 1 min |
 | **Start of a pay period** | Quick check-up; glance at **Spending → Insights** | 2 min |
-| **Big decision** | **Ask any AI**: Finance or In the future | 2 min |
+| **Big decision** | **Ask any AI**: Finance or Future | 2 min |
 
 ---
 
