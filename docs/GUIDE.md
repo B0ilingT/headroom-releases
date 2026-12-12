@@ -10,7 +10,7 @@ Everything the app does, where to find it and how to get the most out of it. The
 ## Contents
 
 1. [Getting started](#-getting-started)
-2. [How the app is organised](#-how-the-app-is-organised)
+2. [How the app is organised](#-how-the-app-is-organised) · [Follow a figure](#follow-a-figure)
 3. [🏠 Home](#-home)
    - [Left this week](#left-this-week) · [Needs attention](#needs-attention) · [Your money](#your-money) · [Payday check](#payday-check)
 4. [✍️ Logging spending](#️-logging-spending)
@@ -69,6 +69,27 @@ Each tab covers one job, so everything for that job is in one place:
 - **Logging a payment:** the round **+** at the bottom right of Home and Spending, within thumb reach. The new-payment sheet also has **Not bought yet? Check if you can afford it**, which opens Can I buy it? with what you typed.
 - **+** at the top of **Budget** and **Accounts** opens a menu of everything you can add there (bills, plans, payday extras and savings goals; accounts, cards, loans, investments, pensions, Trading 212, share sales, money on its way and money someone owes you). An empty section also shows its own **Add** row, so a new setup isn't a blank page.
 - Tapping **Spending** in the tab bar always takes you back to the transaction list.
+- **Tap a figure to see what's behind it.** Figures with a small **›** after them, and rows with **›**, open what they're made of: see [Follow a figure](#follow-a-figure).
+
+### Follow a figure
+
+Most totals in the app open the payments or accounts they come from, so you never have to work out where a number came from:
+
+| Tap | Opens |
+|---|---|
+| **Payday in N days** (top of Home) | Your payday |
+| **£X spent today** (top of Home) | Today's payments |
+| **£X of £Y spent** on Left this week | This week's payments in Spending |
+| **Details** on Left this week → **Weekly budget**, **Spent**, **Spent today** | Your weekly budget, this week's payments, today's payments |
+| **All payments to …** at the bottom of a payment | Every payment with that name, and what you spent there in the last year |
+| **Paid** on a bill | The payments that paid it; **See all** shows them in Spending |
+| **See all** on an account's recent payments (current, savings and credit card) | Spending, filtered to that account |
+| **Details** on net worth | What makes it up; tap a part to jump to it on Accounts |
+| **See these payments** under a category in Insights → By category | Those payments |
+| A week's bar in Insights → Last 8 weeks | That week's payments |
+| **Spending lately** on Budget | The weeks it's worked out from |
+
+When Spending is showing one of these, a chip at the top names it with the number of payments and their total (the same total as the figure you tapped). Tap the chip (✕) to see everything again; leaving Spending clears it too.
 
 ---
 
@@ -156,7 +177,7 @@ Two figures: **Enough until payday?** (Yes, with what's spare, or how much you'r
 - **Not yet:** asks again tomorrow.
 
 ### Also on Home
-With the standard layout: **Quick add** (headed *Tap to log again*: one tap logs something you buy often, and the message tells you what's left this week), **Coming up** (bills, payday, card payments and plans in the next two weeks) and **Recent** (**See all** opens Spending).
+With the standard layout: **Quick add** (headed *Tap to log again*: one tap logs something you buy often, and the message tells you what's left this week), **Coming up** (the next four bills, paydays, card payments and plans in the next two weeks; **Calendar** shows the rest) and **Recent** (**See all** opens Spending).
 
 ---
 
@@ -286,7 +307,7 @@ Budget → **+** → **Monthly limit for a category**. Pick a category and an am
 Budget → **+** → **Trip or holiday**: name, dates and a budget (needed, since the trip's spending comes out of it). Everything you spend between those dates comes out of the trip instead of your weekly budget; bills carry on as normal. While you're away, Home shows what's left and roughly how much a day.
 
 ### Bills calendar
-Budget → **Bills calendar**: a month grid with a dot for each bill (red), payday (green), plan (blue) and trip (orange). Tap a day to jump to it in the list below; swipe between months with the arrows.
+Budget → **Calendar** (beside the Bills and subscriptions heading, or beside Coming up on Home): a month grid with a dot for each bill (red), payday (green), plan (blue) and trip (orange). Tap a day to jump to it in the list below; swipe between months with the arrows.
 
 ### Plans and upcoming costs
 - **Small plans** (pub, cinema) come out of **that week's money** and show as "planned" on Home.
@@ -314,9 +335,9 @@ Grouped as **what you have** (bank accounts, investments, pensions), **what you 
 
 Every figure built from your balances moves together: change a balance anywhere (Update balances, the account itself, a bank notification, a statement, prices, Trading 212, logging a payment) and net worth, the net worth line, Home, earmarking, goals and the Home Screen widget all show the new figure straight away. The small line under net worth is the last year outside pensions. Money moved into an investment or pension counts until you next set its value. A card you don't clear gathers interest on its due date, and savings with a rate earn it monthly, until you type a new balance. **+** at the top adds anything: a bank account, credit card, loan, investment, pension, Trading 212, a share sale, money on its way, or money someone owes you. Sections only show once they have something in them, and you can have as many cards, pensions and accounts as you like.
 
-**Money you can't touch yet** sits under net worth, with a switch for each: **Pensions** (plus any account marked *Locked away*) and **ESPP not bought yet** (money taken from your pay in the current share scheme buying period). Switch one off to leave it out of the net worth total; they work separately and stay as you left them.
+**Details** on the net worth card shows what makes up the figure (bank accounts, investments, pensions, money on its way, cards and loans, adding up to the total); tap a part to jump to it. Below that are **Money you can't touch yet**, with a switch for each: **Pensions** (plus any account marked *Locked away*) and **ESPP not bought yet** (money taken from your pay in the current share scheme buying period). Switch one off to leave it out of the net worth total; they work separately and stay as you left them.
 
-**Earmarked for goals** (when you have goals) shows how much of the money you can use is earmarked, what's free and your safety net. Tap it to earmark money for each goal; see [Saving for](#saving-for).
+Details also has your **savings goal** and **Earmarked for goals** (when you have goals), which shows how much of the money you can use is earmarked, what's free and your safety net. Tap it to earmark money for each goal; see [Saving for](#saving-for). If your goals count on more than you have, a warning shows on the Accounts page itself.
 
 The switch at the top moves between **Now** and **Future**. Future is where [Strategies](#strategies) live: a projection of every account, with and without the moves you're planning.
 
