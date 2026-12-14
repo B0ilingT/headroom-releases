@@ -22,7 +22,7 @@ Everything the app does, where to find it and how to get the most out of it. The
    - [Balances](#how-balances-stay-right) · [Credit cards](#credit-cards) · [Loans](#loans) · [Shares and ESPP](#shares-espp-and-portfolio) · [Money owed to you](#money-owed-to-you) · [Credit score](#credit-score)
 8. [🧰 Tools](#-tools)
    - [Can I buy it?](#can-i-buy-it) · [Ask any AI](#ask-any-ai) · [Bonus calculator](#bonus-and-shares-calculator) · [Lump sum](#plan-a-lump-sum) · [Statements and payment names](#statements-and-payment-names) · [Preferences and data](#preferences-and-your-data)
-   - [Strategies](#strategies) · [Pay rise outlook](#pay-rise-outlook) · [Inflation](#inflation-and-buying-power) · [About you](#about-you) · [Money on its way](#money-on-its-way) · [Payment cards](#payment-cards) · [NHS shift pay](#nhs-shift-pay) · [Categories](#categories)
+   - [Find a feature](#find-a-feature) · [Strategies](#strategies) · [Pay rise outlook](#pay-rise-outlook) · [Inflation](#inflation-and-buying-power) · [About you](#about-you) · [Money on its way](#money-on-its-way) · [Payment cards](#payment-cards) · [NHS shift pay](#nhs-shift-pay) · [Categories](#categories)
 9. [📱 Widgets](#-widgets)
 10. [🔁 Everyday routines](#-everyday-routines)
 11. [❓ FAQ and troubleshooting](#-faq-and-troubleshooting)
@@ -58,9 +58,10 @@ Each tab covers one job, so everything for that job is in one place:
 | 📋 **Spending** | *Where has my money gone?* | **Transactions** (search, filters, every payment) and **Insights** (trends, habits, breakdown, where to cut), switched at the top |
 | 📅 **Budget** | *What's the plan for the month?* | Your weekly budget (the realistic figure when it's lower, with your target under it), budget check-up, pay, payday extras, bills, plans, savings goals and targets, top to bottom in that order |
 | 🏦 **Accounts** | *What do I have and what do I owe?* | **Now:** net worth, bank accounts, investments, pension, cards, loans, money owed to you and your credit score. **Future:** strategies, where your money will be, and the assumptions behind it (growth, pay rise, inflation) |
-| 🧰 **Tools** | *Help me decide, or change a setting* | **Before you spend:** Can I buy it?, Ask any AI, lump sum planner, bonus calculator. **Settings:** About you, Payments and categories, Preferences, Backup and data |
+| 🧰 **Tools** | *Help me decide, or change a setting* | **Find a feature** search box at the top. **Before you spend:** Can I buy it?, Ask any AI, lump sum planner, bonus calculator. **Settings:** About you, Payments and categories, Preferences, Backup and data |
 
 **Getting around:**
+- **Find a feature:** type what you want in the search box at the top of **Tools** (or tap the magnifier at the top right of Home). Use your own words: *raise*, *wage* or *payslip* find your pay, *direct debit* finds Bills, *dark mode* finds Appearance. Typos are fine. See [Find a feature](#find-a-feature).
 - **ⓘ buttons:** screens show the short version. Tap ⓘ beside a figure or section header for the explanation.
 - **Appearance:** Tools → Settings → Preferences → Automatic, Light or Dark, a softer dark, and an accent colour.
 - **Sheets** (the cards that slide up) have **Cancel** (or **‹ Back**) on the left and **Save/Add** on the right. A sheet you only look at, such as Edit Home or Categories, has a single **Done** at the top right. **Swipe a sheet down** by its handle or title to close it, and press **return** on the keyboard to save.
@@ -433,6 +434,7 @@ Add scores from **Experian** (0–999), **Equifax / ClearScore** (0–1000) or *
 ## 🧰 Tools
 
 Tools has the things that help you decide, and one **Settings** row for everything that configures the app:
+- **Find a feature:** a search box at the top for any feature or setting, in your own words (see below).
 - **Before you spend:** Can I buy it?, Ask any AI, Plan a lump sum, Bonus and shares.
 - **Settings** (one screen):
   - **About you:** age, work, hours a week and pay reviews, and **NHS shift pay** inside it.
@@ -440,6 +442,15 @@ Tools has the things that help you decide, and one **Settings** row for everythi
   - **Preferences:** appearance, text size, calendar and your AI key.
   - **Automatic capture** and **Home Screen** set-up.
   - **Backup and data** and **Check for updates.** After **Update now**, Headroom restarts in the new version by itself (from 3.11.0 on), so there is no need to close it and open it again.
+
+### Find a feature
+
+The search box at the top of **Tools** finds any feature or setting from what you type, so you don't need to know where it lives. The magnifier at the top right of **Home** opens it with the keyboard up.
+- **Use your own words.** Each feature knows the other names people use for it: *raise*, *salary*, *wage*, *income* and *payslip* all find **Salary and take-home pay**; *direct debit*, *standing order*, *Netflix* and *rent* find **Bills and subscriptions**; *IOU* and *split the bill* find **Money owed to you**; *debt*, *overdraft* and *car finance* find **Loans**. Whole questions work too, such as *how do I change my pay* or *can I afford it*.
+- **Typos and half words are fine.** *sallary*, *morgage* and *dak mode* find the right thing, and results appear as you type.
+- **Each result says where it lives**, such as *Budget → Pay*, so next time you can go straight there. Tap it to open it. If it's a section of a screen (Bills on Budget, Appearance in Preferences), the app takes you there and briefly highlights it.
+- **Looking for a payment, not a feature?** The last row, *Search payments for "…"*, searches your payments in Spending instead.
+- Clear the box to see the usual Tools list again. Leaving Tools clears it too.
 
 Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the **Import** button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
 
