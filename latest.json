@@ -1,5 +1,5 @@
 {
- "version": "3.27.0",
- "notes": "• Get back on track explains a dip. Spreading the catch-up over longer usually gives you more a week, but not always: the longer plan has to cover every bill until its end date. When a longer option shows less than the one above it, the row now says why, for example *Lower: Car insurance (£400) is due and that pay cycle is 5 weeks long*, or a monthly bill that comes out twice before that payday. The ⓘ by *Get back on track* explains it too. The figures themselves were already right.",
+ "version": "3.28.0",
+ "notes": "• Type the bonus you were told about. Money on its way and Payday extra (type *Bonus*) have a *Bonus before tax* box. Type the figure before tax and the app works out what lands: income tax, National Insurance and student loan worked out on top of your salary, and your pension if it's taken from bonuses (a switch, on by default). It shows the breakdown, fills in the amount, and you can still change the amount if your payslip says otherwise.\n• New tests for both.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }
