@@ -284,7 +284,7 @@ Under it:
   > Yours until payday + next pay − card payoff so far − savings transfer − bills until the payday after next − plans with money set aside, divided by the weeks remaining
 
   Tap it to see the whole sum. Then:
-  - **Get back on track:** choose **this pay cycle** or about **1, 2 or 3 more months**. Each shows its weekly amount. Once picked, Home and the widget use it until the end date, then your target comes back by itself. **Stop the plan** any time.
+  - **Get back on track:** choose **this pay cycle** or about **1, 2 or 3 more months**. Each shows its weekly amount. A longer plan is usually higher, but not always: it has to cover every bill until its end date, so if a later pay cycle has a yearly bill, a monthly bill that comes out twice, a plan or trip, or is 5 weeks long, its figure can be lower than the shorter plan. That row then says why, starting **Lower:**. Once picked, Home and the widget use it until the end date, then your target comes back by itself. **Stop the plan** any time.
   - **Ways to make it easier:** skip the next savings transfer, cancel or pause a subscription, and where the spending could come from (your top flexible categories, with lower amounts).
 - **Budget check-up:** a quick run through pay, deductions, balances, bills and weekly money, ending with a recommended allowance.
 
