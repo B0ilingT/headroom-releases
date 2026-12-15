@@ -39,20 +39,23 @@ If you stop part way, Home shows a **Finish setting up** checklist. Everything c
 ### Getting around
 <!-- also: navigation, tabs, menu, tab bar, sheets, back button, done button, close, close all, x button, swipe down, info button, i button, how to use -->
 
-The tab bar at the bottom has five tabs. Each one answers one question:
+The tab bar at the bottom has four tabs. Each one answers one question, and related things sit together: your goals, emergency fund, money coming in and money plans are all on one page (**Money → Plans**).
 
 | Tab | The question it answers |
 |---|---|
 | **Home** | How am I doing this week, and does anything need me? |
 | **Spending** | Where has my money gone? |
 | **Budget** | What's the plan for the month? |
-| **Accounts** | What do I have, what do I owe, and where will I be? |
-| **Tools** | Help me decide, or change a setting |
+| **Money** | What do I have, what's it for, and where will I be? Switch between **Have**, **Plans** and **Future** at the top |
+
+**Tools** (Can I buy it?, Ask any AI, Plan my money, the bonus calculator, Deals right now, Find a feature and Settings) is the **gear** at the top right of Home, next to search.
+
+**Prefer the old look?** Tools → Settings → Preferences → **Classic look** brings back the design from before Headroom 4 (blue, coloured icons, five tabs with Tools and Accounts, goals on Budget) in one tap. Turn it off to come back. Nothing you've entered changes either way.
 
 - **ⓘ buttons** next to a figure or heading explain it in a pop-up.
 - **Sheets** slide up from the bottom. Cancel or Back is on the left, Save or Add on the right. A sheet you only read has a single **Done**. Swipe a sheet down to close it.
 - **Close everything in one tap:** when you're more than one step into a sheet, a round **✕** sits first at the top left. One tap closes every sheet at once. Back beside it goes one step. Tapping the dimmed page behind a sheet does the same.
-- **+** (round, bottom right) on Home and Spending logs a payment. **+** at the top of Budget and Accounts adds anything that belongs there.
+- **+** (round, bottom right) on Home and Spending logs a payment. **+** at the top of Budget and Money adds anything that belongs there.
 - **Tap a figure to see what's behind it.** Figures with a small **›** open the payments or accounts they're made from. See [Follow a figure](#follow-a-figure).
 
 ### Follow a figure
@@ -418,6 +421,8 @@ Each bill has a name, type, amount, how often (monthly, yearly, weekly, every 4 
 <!-- also: goals, saving for, save up, target, savings target, house deposit, car, holiday fund, pot, kept in, paid from, progress -->
 <!-- shot: bud-saving | Saving for: what's free to earmark, and each goal. -->
 
+In Headroom 4 goals live on **Money → Plans** (Budget has one **Saving** row that takes you there). With **Classic look** on they're back at the bottom of Budget.
+
 Each goal has a target, what's saved, and an optional date or monthly amount. It shows %, the monthly amount needed and when you'll get there.
 
 - **Paid from:** **Savings transfer** (uses the transfer you already make), **Weekly budget** (takes the monthly amount off what you can spend) or **Only what I add**.
@@ -444,9 +449,27 @@ Every goal gets a read, live as you type: **Looks affordable** (green), **Doable
 <!-- also: emergency fund, rainy day, safety net, savings goal, net worth target, targets -->
 <!-- shot: bud-targets | Your emergency fund and overall savings targets. -->
 
-Two targets at the end of Budget, with progress: your **emergency fund** and a **savings goal** for everything outside your pension. Tap either to change it.
+Two targets on **Money → Plans** (the end of Budget in Classic look), with progress: your **emergency fund** and a **savings goal** for everything outside your pension. Tap either to change it.
 
 ## Accounts
+
+In Headroom 4 this tab is called **Money**, with three parts at the top: **Have** (everything in this section), **Plans** (Plan my money, money coming in, goals and the safety net) and **Future**. With Classic look on it's **Accounts** again, with **Now** and **Future**.
+
+### Plan my money
+<!-- also: money plan, plan my money, split money, bonus and shares, where should my money go, allocate, sell shares and save, emergency fund and pc, decide what to do with money, windfall plan -->
+<!-- shot: money-plan | Plan my money: say what money, where it goes, then see the plan. -->
+
+For "I've got some shares and a bonus coming; I'll put £5,000 toward a PC, £6,000 in my emergency fund and save the rest", in one place. Open it from **Money → Plans**, **+** on Money, Tools, or **Plan this** in the bonus and shares calculator. Three short steps:
+
+1. **What money?** Switch on what's in play: **free money now** (what isn't earmarked or kept as your safety net), **sell shares** (type how much; it shows how many shares that is, the gain and any capital gains tax), anything already **coming in** (money on its way, a bonus in Payday extras), a **bonus coming** (type it before tax and it works out the take-home) or **some other money**.
+2. **Where it goes:** add your goals, the **emergency fund** (it suggests what fills it), a **card** to pay off, **fun money** or **something new** (a name and amount, for example *New PC £5,000*). **Left to place** counts down, and **the rest goes to** a savings account, ISA or goal, or stays free. **Suggest a split for me** fills it in for you.
+3. **Your plan:** an *Is it a good idea?* read (does it add up, does it fill your safety net, card interest, capital gains tax), then each part by **when it happens**: *Now*, *When the share sale lands*, *When the bonus lands*.
+
+**Save** makes what's needed: new things become goals, the share sale is recorded (the shares come off the holding and the money is on its way), and a new bonus or other money is added as money on its way **for savings**, so none of it counts as spending money. The plan then shows on **Money → Plans** with each step **Done** or **Waiting**:
+
+- A goal with no account counts its money as soon as the money lands. No tapping needed.
+- Anything that needs money moving (to the emergency fund, an ISA, a pot, a card) waits until the money has landed. Then Home shows **Your money plan: 1 step to do** with **I've moved it**. Move it in your banking app, tap it, and the balances follow.
+- **Change** opens *Where it goes* with the money that's still to be used; parts already done stay done. **Delete the plan** takes back what it added that hasn't happened yet (with Undo). Goals it made and money already moved stay.
 
 ### Net worth and your accounts
 <!-- also: accounts, balances, bank accounts, net worth, total, wealth, what I own, assets, current account, savings account -->
@@ -648,7 +671,7 @@ Every prompt includes your pay, accounts, cards, loans, net worth, share scheme,
 <!-- also: windfall, lump sum, bonus plan, what to do with money, inheritance, gift, tax refund, split money -->
 <!-- shot: tool-lump | Plan a lump sum suggests a split. -->
 
-Enter a bonus, gift or share sale and it suggests a split: fun money, clearing card debt (highest interest first), your emergency fund, upcoming costs, then savings or investing. **I've moved it** records the moves so balances update.
+Enter a bonus, gift or share sale and it suggests a split: fun money, clearing card debt (highest interest first), your emergency fund, upcoming costs, then savings or investing. **I've moved it** records the moves so balances update. In Headroom 4 the same split is **Suggest a split for me** in [Plan my money](#plan-my-money); this screen is on Tools when **Classic look** is on.
 
 ### User guide
 <!-- also: help, manual, instructions, how to, documentation, faq, support, guide -->
@@ -702,7 +725,8 @@ About 3,600 UK shops and services are recognised automatically. Change one payme
 <!-- also: appearance, dark mode, light mode, theme, colour, accent colour, text size, bigger text, font size, calendar access, api key -->
 <!-- shot: set-prefs | Preferences: appearance and text size. -->
 
-- **Appearance:** Automatic, Light, Dark or a softer dark, and nine accent colours.
+- **Appearance:** Automatic, Light, Dark or a softer dark, and nine accent colours (the first is Headroom green). Light mode is **Calm** (warm off-white) and dark mode is **Night** (near-black, mint).
+- **Classic look** brings back the design from before Headroom 4. When you first open 4.0, a card on Home offers the same choice: **Keep it** or **Classic look**.
 - **Text size:** Automatic follows your iPhone, or choose Standard, Large or Larger.
 - **Read my calendar** for plans, and an optional Anthropic API key for AI second opinions.
 
