@@ -22,7 +22,7 @@ Everything the app does, where to find it and how to get the most out of it. The
    - [Balances](#how-balances-stay-right) · [Credit cards](#credit-cards) · [Loans](#loans) · [Shares and ESPP](#shares-espp-and-portfolio) · [Money owed to you](#money-owed-to-you) · [Credit score](#credit-score)
 8. [🧰 Tools](#-tools)
    - [Can I buy it?](#can-i-buy-it) · [Ask any AI](#ask-any-ai) · [Bonus calculator](#bonus-and-shares-calculator) · [Lump sum](#plan-a-lump-sum) · [Statements and payment names](#statements-and-payment-names) · [Preferences and data](#preferences-and-your-data)
-   - [Find a feature](#find-a-feature) · [Strategies](#strategies) · [Pay rise outlook](#pay-rise-outlook) · [Inflation](#inflation-and-buying-power) · [About you](#about-you) · [Money on its way](#money-on-its-way) · [Payment cards](#payment-cards) · [NHS shift pay](#nhs-shift-pay) · [Categories](#categories)
+   - [Find a feature](#find-a-feature) · [Deals right now](#deals-right-now) · [Strategies](#strategies) · [Pay rise outlook](#pay-rise-outlook) · [Inflation](#inflation-and-buying-power) · [About you](#about-you) · [Money on its way](#money-on-its-way) · [Payment cards](#payment-cards) · [NHS shift pay](#nhs-shift-pay) · [Categories](#categories)
 9. [📱 Widgets](#-widgets)
 10. [🔁 Everyday routines](#-everyday-routines)
 11. [❓ FAQ and troubleshooting](#-faq-and-troubleshooting)
@@ -437,6 +437,7 @@ Add scores from **Experian** (0–999), **Equifax / ClearScore** (0–1000) or *
 Tools has the things that help you decide, and one **Settings** row for everything that configures the app:
 - **Find a feature:** a search box at the top for any feature or setting, in your own words (see below).
 - **Before you spend:** Can I buy it?, Ask any AI, Plan a lump sum, Bonus and shares.
+- **Deals:** Deals right now, the best card and savings deals checked every week (see below).
 - **Settings** (one screen):
   - **About you:** age, work, hours a week and pay reviews, and **NHS shift pay** inside it.
   - **Payments and categories:** Payment cards, Payment names and Payment rules (how payments find the right account and name), and Categories.
@@ -454,6 +455,16 @@ The search box at the top of **Tools** finds any feature or setting from what yo
 - Clear the box to see the usual Tools list again. Leaving Tools clears it too.
 
 Things that used to sit here too now live where they're used: **Strategies, Pay rise outlook and Inflation** are in **Accounts → Future**; **Import a statement** is the **Import** button on **Spending**; **Run setup again** is **Budget → Budget check-up**.
+
+### Deals right now
+**Tools → Deals right now** lists the best UK card and savings deals, checked every week, and works out what they would mean for you.
+- **For you** uses your own accounts. A card you pay interest on shows what a 0% balance transfer card would save in the first year, after the transfer fee (for example *£514 less interest in the first year*). A savings account of £500 or more shows how much more the best easy access account (or easy access cash ISA, for an ISA) would pay a year. Add the interest rate (APR or AER) on each account's screen for the right figures.
+- **Cards:** the longest 0% balance transfers, the best with no transfer fee, and the longest 0% on spending. Each shows the fee and the rate once the 0% ends.
+- **Savings:** easy access, easy access cash ISAs, notice accounts and fixed rates, with any conditions (new customers only, bonus that ends, minimum deposit).
+- **Investing:** general information, not advice for you. It first checks the basics against your numbers (card debt, emergency fund, ISA allowance left), then explains common approaches such as a global index fund in a stocks and shares ISA, pension top-ups and the Lifetime ISA, with a link to MoneyHelper's free guidance.
+- **Tap a deal** to open the provider's site, and check the details there before you apply or move money.
+- **How it stays up to date:** the figures come from public comparison tables (listed at the bottom of the screen) and are checked once a week. The app downloads the newest list when it has signal, and shows when it was checked. If the list hasn't been updated for over two weeks, it says rates may have changed.
+- **On Home:** when a switch would save you £100 a year or more, one suggestion says so. **Not now** hides it for three months.
 
 ### Can I buy it?
 Also on Home and the widget (`check` parameter).
