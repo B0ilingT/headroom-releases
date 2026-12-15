@@ -230,7 +230,7 @@ Set up automatic logging in **Tools → Settings → Automatic capture**. See [A
 
 Tap any payment to change it. The rarer options are under **More options** on a new payment.
 
-- **Refund or money back:** gives the money back to this week (shows as **+£** in green).
+- **Refund or money back:** gives the money back to this week (shows as **+£** in green). Typing a minus sign in the amount turns it on for you.
 - **Spending / Card payment / Transfer / Ignore:** only Spending counts towards your budget. Card payment is paying off a card. Transfer is between your own accounts. Ignore keeps it in history but out of everything.
 - **Account, date** and **For a plan**.
 - **Someone owes me part of this:** split it. See [Money owed to you](#money-owed-to-you).
@@ -786,6 +786,11 @@ Add one like any widget: hold the Home Screen, tap **+**, choose **Scriptable**,
 
 #### A balance looks wrong
 Tap **Update balances** and type what your bank shows. That becomes the new starting point; nothing is logged as spending. If it keeps drifting, look for a payment on the wrong account, or a transfer marked as spending.
+
+#### A box won't take a minus sign, or changed what I typed
+Every box only takes values that make sense for it. Amounts, prices, salaries and limits can't be negative. Percentages and interest rates go from 0 to 100. A credit score is a whole number, and the last digits of a card are four numbers. A credit score check, a past pay rise or a share purchase can't be in the future, and a trip can't end before it starts. Balances are the exception: they can go below zero, because a current account can be overdrawn and a card can be in credit. Growth, inflation and a pay rise can be negative too.
+
+If something is out of range when you leave the box or tap **Save**, it's set to the nearest sensible value and a short message says why. Save waits for one more tap so you can check it. Figures saved before this rule are left alone unless you change them.
 
 #### A bill is counted twice
 Open the bill in **Budget** and set **On statements as** to part of the statement text, so the imported payment is recognised as that bill.
