@@ -39,23 +39,20 @@ If you stop part way, Home shows a **Finish setting up** checklist. Everything c
 ### Getting around
 <!-- also: navigation, tabs, menu, tab bar, sheets, back button, done button, close, close all, x button, swipe down, info button, i button, how to use -->
 
-The tab bar at the bottom has four tabs. Each one answers one question, and related things sit together: your goals, emergency fund, money coming in and money plans are all on one page (**Money → Plans**).
+The tab bar at the bottom has five tabs. Each one answers one question:
 
 | Tab | The question it answers |
 |---|---|
 | **Home** | How am I doing this week, and does anything need me? |
 | **Spending** | Where has my money gone? |
 | **Budget** | What's the plan for the month? |
-| **Money** | What do I have, what's it for, and where will I be? Switch between **Have**, **Plans** and **Future** at the top |
+| **Accounts** | What do I have, what do I owe, and where will I be? |
+| **Tools** | Help me decide, or change a setting |
 
-**Settings** is the round button at the top right of Home, next to search. It shows your initials once you add your name in About you (a person otherwise). Settings opens full screen with a **✕** to close it: About you, the tools (Can I buy it?, Ask any AI, the bonus calculators, Deals right now), Payments and categories, Look and feel, Backup and data, All settings and the user guide.
-
-**Prefer the old look?** Tools → Settings → Preferences → **Classic look** brings back the design from before Headroom 4 (blue, coloured icons, five tabs with Tools and Accounts, goals on Budget) in one tap. Turn it off to come back. Nothing you've entered changes either way.
-
-- **Tap the words for an explanation.** In the new look, labels such as *You can spend*, *Free to use* or *Goals* open a short explanation when you tap them (Classic look shows them as ⓘ buttons).
+- **ⓘ buttons** next to a figure or heading explain it in a pop-up.
 - **Sheets** slide up from the bottom. Cancel or Back is on the left, Save or Add on the right. A sheet you only read has a single **Done**. Swipe a sheet down to close it.
 - **Close everything in one tap:** when you're more than one step into a sheet, a round **✕** sits first at the top left. One tap closes every sheet at once. Back beside it goes one step. Tapping the dimmed page behind a sheet does the same.
-- **+** (round, bottom right) on Home and Spending logs a payment. **+** at the top of Budget and Money adds anything that belongs there.
+- **+** (round, bottom right) on Home and Spending logs a payment. **+** at the top of Budget and Accounts adds anything that belongs there.
 - **Tap a figure to see what's behind it.** Figures with a small **›** open the payments or accounts they're made from. See [Follow a figure](#follow-a-figure).
 
 ### Follow a figure
@@ -65,7 +62,7 @@ Most totals open what they're made from, so you never have to work out where a n
 
 | Tap | Opens |
 |---|---|
-| **Payday in N days** (top of Home; in Headroom 4 it's the first line of Coming up) | Your payday |
+| **Payday in N days** (top of Home) | Your payday |
 | **£X spent today** (top of Home) | Today's payments |
 | **£X of £Y spent** on Left this week | This week's payments |
 | **Details** on Left this week | Weekly budget, spent and spent today, each tappable |
@@ -86,7 +83,7 @@ When Spending is filtered like this, a chip at the top shows what it's showing, 
 
 Home is the screen you'll look at most. From the top:
 
-- **Payday in N days** and what you've spent today. In Headroom 4, today's date sits above *This week*, how much a day is left is on the Left this week card (tap it to see today), and payday is always first in Coming up.
+- **Payday in N days** and what you've spent today.
 - **Left this week**, the main number.
 - **Needs attention:** one card at a time for anything that needs you.
 - The cards you've chosen, such as Coming up, Your money and Recent.
@@ -97,10 +94,11 @@ Home is the screen you'll look at most. From the top:
 
 The big number is **your weekly budget, minus what you've spent and what's planned this week**. Weeks run Monday to Sunday.
 
-- **The bar** under it shows spent (solid) and planned (lighter).
-- **The day dots** (Monday to Sunday): today is filled, earlier days are pale, and a day with an orange ring went over its share. **Tap a day** to see its payments. (Classic look shows a ring and day columns instead.)
+- **The ring** shows how much of the week's money is still free: green while you're on pace, orange when you're spending faster than the days are passing, red once it's gone.
+- **The bar** shows spent (solid) and planned (lighter).
+- **The day columns** show each day's spending against that day's share. A red column went over. **Tap a day** to see its payments.
 - **Left today:** what's left this week shared over the days left, including today. Spend less today and later days get more.
-- **On track / Heading over** (the line at the bottom of the card) is a forecast for Sunday. **Details** opens the full breakdown. It learns your usual week after about two weeks.
+- **On track / Heading over** is a forecast for Sunday. It learns your usual week after about two weeks.
 - **Carried from earlier weeks:** if you went over earlier in this pay period, it comes off this week (or good weeks carry forward, if you choose). Everything starts fresh on payday. Change it in **Budget → Weekly budget → Carry over between weeks**.
 - **Realistic if lower:** if your real balances can't cover your target, Left this week uses what they can cover, and says so. See [Target and realistic budget](#target-and-realistic-budget).
 
@@ -247,11 +245,11 @@ To delete, swipe the payment left in Spending. **Undo** appears for a few second
 <!-- also: payments list, history, transactions list, statement, all payments, search payments, find a payment, filter, delete payment, swipe, month card, no-spend days -->
 <!-- shot: spend-tx | Every payment, newest first, with this month at the top. -->
 
-The tabs at the top move between **Payments** (called Transactions in Classic look) and **Insights**. At the top right are **search** (the magnifier) and **import a statement**.
+The switch at the top moves between **Transactions** and **Insights**. **Import** is at the top right.
 
-- **Search:** tap the magnifier, then search by name, category, statement text or amount. Results show a total. The **account chips** under it show one account.
-- **The month card:** spending this month so far against the same point last month, bills and no-spend days, then a bar for each of the last 8 weeks (this week is green) and your categories. Tap a category to show only those payments.
-- **Each day** shows its total spending on the right.
+- **Search** by name, category, statement text or amount. Results show a total.
+- **Account chips** show one account.
+- **The month card:** spending this month against the same point last month, no-spend days, and a category bar. Tap a category to show only those payments.
 - **Swipe left** to delete. **Undo** puts it back.
 
 <!-- shot: spend-search | Search shows matching payments and their total. -->
@@ -314,7 +312,7 @@ What you spent and where, your top places, lowest and highest months, no-spend d
 
 Budget is one page, in the order a month works: what you can spend, what comes in, what goes out, what's planned, and what you're saving for.
 
-The card at the top says **You can spend £X a week**, then how a month works out: take-home, minus bills, saving, anything set aside for plans and goals, leaving what's **left for spending**. Under that are your target and your spending lately. It shows the weekly budget you actually use:
+The card at the top shows the weekly budget you actually use:
 
 - **Your target**, when your money can cover it ("Your target fits your money").
 - **The realistic figure**, when it can't. See below.
@@ -358,12 +356,11 @@ Common reasons it's low: a big card balance coming out of the next pay, bills be
 <!-- also: salary, wages, income, pay rise coming, new salary, future salary, payday, pay date, paid early, christmas payday, bank holiday, weekend, tax, national insurance, pension, student loan, salary sacrifice, payslip, take-home, net pay, gross pay -->
 <!-- shot: bud-pay | Pay, savings transfer and payday extras. -->
 
-- **Salary** sits under **Pay** at the top of Budget, with your next payday and *bonus planned* when one is coming. **Payday** is in Budget settings below.
 - **Paid on the…:** your payday, and whether you're paid the working day before or after when it's a weekend or England and Wales bank holiday.
 - **Paid on a different day, just once:** for an early Christmas payday, say. Everything uses the new date for that month only. **Move back** undoes it.
 - **Salary:** salary before tax, pension, salary sacrifice, student loan plan, share scheme (ESPP), and an optional payslip figure. It shows your take-home this tax year.
 - **Claimed back through your pay:** an allowance your employer pays when you claim it. Home asks before each payday.
-- **Pay rise coming:** a rise you've been told about that starts on a later payday. Type the new salary and pick the payday it starts on. Until then everything uses your salary now; from that payday Home, what your money allows, Coming up, the forecasts and Ask any AI count the extra take-home, and it becomes your salary by itself. Money → Future lists it under Your plans (*Pay rise in January · £36,000 to £40,000*); in Classic look Budget's Salary row says **Rising to … from the … payday**.
+- **Pay rise coming:** a rise you've been told about that starts on a later payday. Type the new salary and pick the payday it starts on. Until then everything uses your salary now; from that payday Home, what your money allows, Coming up, the forecasts and Ask any AI count the extra take-home, and it becomes your salary by itself. Budget's Salary row says **Rising to … from the … payday** until then.
 
 <!-- shot: bud-payday | Your payday, including a one-off different date. -->
 <!-- shot: bud-salary | Salary and deductions. -->
@@ -377,8 +374,6 @@ Common reasons it's low: a big card balance coming out of the next pay, bills be
 ### Bills and subscriptions
 <!-- also: direct debits, standing orders, regular payments, recurring, subscriptions, rent, mortgage, council tax, energy, phone, streaming, price rise, free trial, bill went up -->
 <!-- shot: bud-bills | Bills and subscriptions, with when each is next due. -->
-
-Budget shows **Bills · £X a month** right under Pay: your bills in the order they're due, with the date each is next paid. **All** shows the rest when there are more than five.
 
 Each bill has a name, type, amount, how often (monthly, yearly, weekly, every 4 weeks), day, account, and **On statements as** so imported payments match it. Bills move the right account's balance on their due date.
 
@@ -423,8 +418,6 @@ Each bill has a name, type, amount, how often (monthly, yearly, weekly, every 4 
 <!-- also: goals, saving for, save up, target, savings target, house deposit, car, holiday fund, pot, kept in, paid from, progress -->
 <!-- shot: bud-saving | Saving for: what's free to earmark, and each goal. -->
 
-In Headroom 4 goals live on **Money → Plans** (Budget has one **Saving** row that takes you there). With **Classic look** on they're back at the bottom of Budget.
-
 Each goal has a target, what's saved, and an optional date or monthly amount. It shows %, the monthly amount needed and when you'll get there.
 
 - **Paid from:** **Savings transfer** (uses the transfer you already make), **Weekly budget** (takes the monthly amount off what you can spend) or **Only what I add**.
@@ -451,26 +444,24 @@ Every goal gets a read, live as you type: **Looks affordable** (green), **Doable
 <!-- also: emergency fund, rainy day, safety net, savings goal, net worth target, targets -->
 <!-- shot: bud-targets | Your emergency fund and overall savings targets. -->
 
-Two targets on **Money → Plans** (the end of Budget in Classic look), with progress: your **emergency fund** and a **savings goal** for everything outside your pension. Tap either to change it.
+Two targets at the end of Budget, with progress: your **emergency fund** and a **savings goal** for everything outside your pension. Tap either to change it.
 
 ## Accounts
-
-In Headroom 4 this tab is called **Money**, with three tabs at the top (the current one is underlined). **Have** opens on your net worth (tap it for the details; it also says how much it changed this month), then each group with its total on the right (Cash, Investments, Pension, Credit cards, Loans). **Update balances** and **Portfolio** are in the **+** menu at the top right. The three parts are: **Have** (everything in this section), **Plans** (Plan my money, money coming in, goals and the safety net) and **Future**. With Classic look on it's **Accounts** again, with **Now** and **Future**.
 
 ### Plan my money
 <!-- also: money plan, plan my money, split money, bonus and shares, where should my money go, allocate, sell shares and save, emergency fund and pc, decide what to do with money, windfall plan -->
 <!-- shot: money-plan | Plan my money: say what money, where it goes, then see the plan. -->
 
-For "I've got some shares and a bonus coming; I'll put £5,000 toward a PC, £6,000 in my emergency fund and save the rest", in one place. Open it from **Money → Plans**, **+** on Money, or **Plan this** in the bonus and shares calculator. Three short steps:
+For "I've got some shares and a bonus coming; I'll put £5,000 toward a PC, £6,000 in my emergency fund and save the rest", in one place. Open it from **Tools**, **Accounts → Plans**, **+** on Accounts, or **Plan this** in the bonus and shares calculator. Three short steps:
 
-1. **What money?** Tap what's in play (the rest stay faded): **free money now** (what isn't earmarked or kept as your safety net), **sell shares** (type how much; it shows what it's worth and any capital gains tax), anything already **coming in** (money on its way, a bonus in Payday extras), a **bonus coming** (type it before tax and it works out the take-home; once filled in it folds into its row, tap its line to change it) or **some other money**.
+1. **What money?** Switch on what's in play: **free money now** (what isn't earmarked or kept as your safety net), **sell shares** (type how much; it shows how many shares that is, the gain and any capital gains tax), anything already **coming in** (money on its way, a bonus in Payday extras), a **bonus coming** (type it before tax and it works out the take-home) or **some other money**.
 2. **Where it goes:** add your goals, the **emergency fund** (it suggests what fills it), a **card** to pay off, **fun money** or **something new** (a name and amount, for example *New PC £5,000*). **Left to place** counts down, and **the rest goes to** a savings account, ISA or goal, or stays free. **Suggest a split for me** fills it in for you.
-3. **Your plan:** an *Is it a good idea?* read (does it add up, does it fill your safety net, card interest, capital gains tax), then each part by **when it happens**: *Now*, *When the share sale lands*, *When the bonus lands*. Money that has to move (to the emergency fund or an ISA) is placed first; money kept for a goal in the account it lands in (*Keep for the PC · In Current account*) comes last.
+3. **Your plan:** an *Is it a good idea?* read (does it add up, does it fill your safety net, card interest, capital gains tax), then each part by **when it happens**: *Now*, *When the share sale lands*, *When the bonus lands*.
 
-**Save** makes what's needed: new things become goals, the share sale is recorded (the shares come off the holding and the money is on its way), and a new bonus or other money is added as money on its way **for savings**, so none of it counts as spending money. The plan then shows on **Money → Plans** with each step **Done** or **Waiting**:
+**Save** makes what's needed: new things become goals, the share sale is recorded (the shares come off the holding and the money is on its way), and a new bonus or other money is added as money on its way **for savings**, so none of it counts as spending money. The plan then shows on **Accounts → Plans** with each step **Done** or **Waiting**:
 
 - A goal with no account counts its money as soon as the money lands. No tapping needed.
-- Anything that needs money moving (to the emergency fund, an ISA, a pot, a card) waits until the money has landed. Then Home shows the step, for example **Move £6,000 to Emergency savings · Your share sale has landed**, with **Done**. Tap the words to see the whole plan. Move it in your banking app, tap it, and the balances follow.
+- Anything that needs money moving (to the emergency fund, an ISA, a pot, a card) waits until the money has landed. Then Home shows **Your money plan: 1 step to do** with **I've moved it**. Move it in your banking app, tap it, and the balances follow.
 - **Change** opens *Where it goes* with the money that's still to be used; parts already done stay done. **Delete the plan** takes back what it added that hasn't happened yet (with Undo). Goals it made and money already moved stay.
 
 ### Net worth and your accounts
@@ -533,7 +524,7 @@ Set the amount owed, credit limit, APR, any 0% deal end date and the payment due
 - **Purchases and sales:** date, shares, price, fees and exchange rate. Gains use average cost, with this tax year's tax-free allowance and an estimated Capital Gains Tax.
 - **Prices I'd sell at:** your own notes of target prices, with what you'd get and the tax.
 - **Share scheme (ESPP):** set up in **Budget → Salary**. During a buying period, Investments shows a locked **ESPP, buying now** row: what's gone in from your pay, and about what it'll buy.
-- **Portfolio** (next to Investments, or **+ → Portfolio** in Headroom 4): every holding's value, cost and gain.
+- **Portfolio** (next to Investments): every holding's value, cost and gain.
 
 <!-- shot: acc-shares | One holding. -->
 <!-- shot: acc-portfolio | Portfolio. -->
@@ -586,9 +577,7 @@ Each account shows its provider's icon, guessed from the name. To change it, ope
 
 **Accounts → Future** projects every account forward month by month: pay in, bills and spending out, loans paid with interest, savings earning their rate, investments and pensions growing (5% a year unless you set one), share scheme purchases and extras in their month.
 
-The top shows what you could have in 3 years outside your pension, with a filled line **with your plans** and a dashed line **without** them (without your pay rise and strategies). **Your plans** lists your monthly saving and a pay rise you've set, both **On**, above your own strategies.
-
-- Pick **1 to 10 years**. **Today's money** takes inflation off. In Headroom 4 these, growth, pay rises and inflation are all behind one **Assumptions** row under Your plans. **Cautious** assumes no investment growth and lower sale prices.
+- Pick **1 to 10 years**. **Today's money** takes inflation off. **Cautious** assumes no investment growth and lower sale prices.
 - **Milestones** call out loans paid off, an account going overdrawn, or reaching your savings goal.
 - **Where your money will be** lists every account at the end date.
 
@@ -617,7 +606,7 @@ A strategy is a set of planned moves, for example: sell some shares in April, pa
 ### Find a feature
 <!-- also: search, find, search the app, feature search, where is, how do I, look up, magnifier, can't find -->
 
-The magnifier at the top right of **Home** opens a search box that finds any feature or setting from what you type, so you don't need to know where it lives. (In Classic look the box is at the top of Tools.)
+The search box at the top of **Tools** finds any feature or setting from what you type, so you don't need to know where it lives. The magnifier at the top right of **Home** opens it with the keyboard up.
 
 - **Use your own words.** "raise", "wage" or "payslip" find your pay; "direct debit" or "rent" find Bills; "split the bill" finds Money owed to you. Whole questions work too, such as "how do I change my pay".
 - **Typos and half words are fine,** and results appear as you type.
@@ -675,7 +664,7 @@ Every prompt includes your pay, accounts, cards, loans, net worth, share scheme,
 <!-- also: windfall, lump sum, bonus plan, what to do with money, inheritance, gift, tax refund, split money -->
 <!-- shot: tool-lump | Plan a lump sum suggests a split. -->
 
-Enter a bonus, gift or share sale and it suggests a split: fun money, clearing card debt (highest interest first), your emergency fund, upcoming costs, then savings or investing. **I've moved it** records the moves so balances update. In Headroom 4 the same split is **Suggest a split for me** in [Plan my money](#plan-my-money); this screen is on Tools when **Classic look** is on.
+Enter a bonus, gift or share sale and it suggests a split: fun money, clearing card debt (highest interest first), your emergency fund, upcoming costs, then savings or investing. **I've moved it** records the moves so balances update.
 
 ### User guide
 <!-- also: help, manual, instructions, how to, documentation, faq, support, guide -->
@@ -691,10 +680,10 @@ Enter a bonus, gift or share sale and it suggests a split: fun money, clearing c
 **Tools → Settings** has everything that configures the app: About you, Payments and categories, Preferences, Automatic capture, Home Screen, Backup and data, and Check for updates.
 
 ### About you
-<!-- also: profile, me, name, initials, age, job, employer, hours worked, work hours, pay review, region -->
+<!-- also: profile, me, age, job, employer, hours worked, work hours, pay review, region -->
 <!-- shot: set-about | About you. -->
 
-Your name (only for the initials on Home), age, region, job, sector, experience, hours a week (used for "hours of work"), your last pay rise and when reviews happen. All optional and kept on your phone. It feeds the pay rise outlook and Ask any AI.
+Age, region, job, sector, experience, hours a week (used for "hours of work"), your last pay rise and when reviews happen. All optional and kept on your phone. It feeds the pay rise outlook and Ask any AI.
 
 ### NHS shift pay
 <!-- also: nhs, shifts, shift pay, enhancements, unsocial hours, nights, weekends, bank shifts, overtime, on call, agenda for change, rota, band -->
@@ -729,8 +718,7 @@ About 3,600 UK shops and services are recognised automatically. Change one payme
 <!-- also: appearance, dark mode, light mode, theme, colour, accent colour, text size, bigger text, font size, calendar access, api key -->
 <!-- shot: set-prefs | Preferences: appearance and text size. -->
 
-- **Appearance:** Automatic, Light, Dark or a softer dark, and nine accent colours (the first is Headroom green). Light mode is **Calm** (warm off-white) and dark mode is **Night** (near-black, mint).
-- **Classic look** brings back the design from before Headroom 4. When you first open 4.0, a card on Home offers the same choice: **Keep it** or **Classic look**.
+- **Appearance:** Automatic, Light, Dark or a softer dark, and nine accent colours.
 - **Text size:** Automatic follows your iPhone, or choose Standard, Large or Larger.
 - **Read my calendar** for plans, and an optional Anthropic API key for AI second opinions.
 
