@@ -1,5 +1,5 @@
 {
- "version": "4.2.0",
- "notes": "Back to the classic design. The Headroom 4 redesign is gone: everyone has the classic look again, with its five tabs (Home, Spending, Budget, Accounts, Tools), blue buttons and coloured icons. There's no look switch any more.\n• Everything added along the way still works in the classic look: Plan my money (on Tools, Accounts → Plans and the + menu), money coming in, and goals with your emergency fund on Accounts → Plans.\n• Nothing you've entered changes.",
+ "version": "4.2.1",
+ "notes": "Moving money to your savings is logged properly.\n• A bank notification for a move between your own accounts (*£6,000.00 transferred to your Savings*, *Transfer of £250 to your Instant Saver*, *You moved £50 into your pot*) is now a transfer from your current account to that savings account. Before, it could be logged as a payment on your credit card when the card had the bank's name in it.\n• Amounts of £1,000 and over written without a comma (*£6000.00*) were cut short to their first three digits (£600). They're now read in full everywhere the app reads an amount: bank and Wallet notifications, balance updates, receipts and Siri. *£1,234* with no pence is no longer read as £1.\n• A payment already logged wrongly stays as it is: tap it to fix the amount and choose Transfer to your savings account.",
  "url": "https://raw.githubusercontent.com/B0ilingT/headroom-releases/main/Headroom.js"
 }

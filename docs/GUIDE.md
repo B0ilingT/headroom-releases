@@ -211,7 +211,7 @@ Tap the round **+** on Home or Spending.
 > If you add an amount that's already logged in the last 3 hours, the app warns you. Tap Add again to log it anyway.
 
 ### Other ways to log
-<!-- also: automatic, apple pay, wallet, bank notifications, shortcuts automation, share sheet, receipt, capture, automatic capture, import -->
+<!-- also: automatic, apple pay, wallet, bank notifications, shortcuts automation, share sheet, receipt, capture, automatic capture, import, transfer to savings, moving money, wrong account, wrong amount -->
 
 | Way | How |
 |---|---|
@@ -223,6 +223,8 @@ Tap the round **+** on Home or Spending.
 | **Widget** | The medium widget's **+ Add** |
 
 Set up automatic logging in **Tools → Settings → Automatic capture**. See [Automatic capture](#automatic-capture). Captured payments are added silently and appear when you next open the app.
+
+When a bank notification says money **moved to your own account** (*£6,000.00 transferred to your Savings*, *You moved £250 into your pot*), it's logged as a **transfer** from your current account to that account, not as spending and never as a card payment. If you have more than one savings account and the notification doesn't name one, it's still a transfer: tap it to pick which account. Amounts of £1,000 and over are read in full, with or without a comma.
 
 ### Changing a payment
 <!-- also: edit payment, change category, refund, money back, transfer, card payment, ignore, split, display name, statement text, rule, for a plan, more options -->
