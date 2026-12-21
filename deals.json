@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "note": "Best-buy figures copied from public comparison tables, checked weekly. Not advice.",
  "sources": [
   {"name": "Which? best credit card deals", "url": "https://www.which.co.uk/money/credit-cards-and-loans/credit-cards/best-credit-card-deals/best-credit-card-deals-azBc81J579Kj", "date": "2026-12-02"},
   {"name": "Which? best 0% balance transfer cards", "url": "https://www.which.co.uk/money/credit-cards-and-loans/credit-cards/best-credit-card-deals/best-0-balance-transfer-credit-cards-atMFj4R64A0D", "date": "2026-12-02"},
-  {"name": "Moneyfacts weekly savings roundup", "url": "https://moneyfactscompare.co.uk/news/savings/best-uk-savings-rates-this-week/", "date": "2026-12-10"},
-  {"name": "Moneyfacts weekly ISA roundup", "url": "https://moneyfactscompare.co.uk/news/savings/best-uk-isa-rates-this-week/", "date": "2026-12-08"}
+  {"name": "Moneyfacts weekly savings roundup", "url": "https://moneyfactscompare.co.uk/news/savings/best-uk-savings-rates-this-week/", "date": "2026-12-17"},
+  {"name": "Moneyfacts weekly ISA roundup", "url": "https://moneyfactscompare.co.uk/news/savings/best-uk-isa-rates-this-week/", "date": "2026-12-15"}
  ],
  "cards": {
   "transfer": [
@@ -27,23 +27,23 @@
  },
  "savings": {
   "easy": [
-   {"provider": "Revolut", "name": "Instant Access Savings", "aer": 5.25, "note": "New current account customers only. Includes a bonus; up to £25,000", "bonus": true, "url": "https://www.revolut.com/en-GB/"},
+   {"provider": "Revolut", "name": "Instant Access Savings", "aer": 5.25, "note": "App only, new current account customers only. Includes a bonus for 30 days; up to £25,000", "bonus": true, "url": "https://www.revolut.com/en-GB/"},
    {"provider": "LemFi", "name": "Instant Access Savings", "aer": 5.0, "note": "App only. Includes a bonus for 6 months", "bonus": true, "url": "https://lemfi.com/"},
    {"provider": "Tembo", "name": "HomeSaver", "aer": 4.77, "note": "App only. Includes a bonus for 12 months", "bonus": true, "url": "https://www.tembomoney.com/"}
   ],
   "isa": [
-   {"provider": "Trading 212", "name": "Cash ISA", "aer": 4.95, "note": "Flexible. Includes a bonus for 12 months", "bonus": true, "url": "https://www.trading212.com/"},
-   {"provider": "Chip", "name": "Smart Cash ISA", "aer": 4.94, "note": "Flexible, app only. Includes a bonus for 12 months; takes ISA transfers", "bonus": true, "url": "https://www.getchip.uk/"},
-   {"provider": "Plum", "name": "Cash ISA", "aer": 4.93, "note": "Flexible, app only. Includes a bonus for 12 months", "bonus": true, "url": "https://withplum.com/"}
+   {"provider": "Plum", "name": "Cash ISA", "aer": 5.01, "note": "Flexible, app only. Includes a bonus for 12 months", "bonus": true, "url": "https://withplum.com/"},
+   {"provider": "Tembo", "name": "Standard Cash ISA", "aer": 5.0, "note": "Flexible, app only, new money only. Includes a bonus for 12 months", "bonus": true, "url": "https://www.tembomoney.com/"},
+   {"provider": "Chip", "name": "Smart Cash ISA", "aer": 4.8, "note": "Flexible, app only. Includes a bonus for 12 months; takes ISA transfers", "bonus": true, "url": "https://www.getchip.uk/"}
   ],
   "notice": [
-   {"provider": "Bank of London and The Middle East", "name": "90 Day Notice", "aer": 4.58, "note": "90 days' notice. Expected profit rate", "url": "https://www.blme.com/"},
+   {"provider": "Bank of London and The Middle East", "name": "90 Day Notice", "aer": 4.58, "note": "90 days' notice. Expected profit rate; from £10,000", "url": "https://www.blme.com/"},
    {"provider": "QIB (UK)", "name": "31 Day Notice via Raisin", "aer": 4.4, "note": "31 days' notice. From £1,000", "url": "https://www.raisin.co.uk/"}
   ],
   "fixed": [
-   {"provider": "Morgan Stanley", "name": "1 Year Fixed via Raisin", "aer": 5.38, "term": 12, "note": "Locked for 1 year. From £1,000", "url": "https://www.raisin.co.uk/"},
+   {"provider": "Al Rayan Bank", "name": "1 Year Fixed Term Deposit via Meteor", "aer": 5.45, "term": 12, "note": "Locked for 1 year. Expected profit rate; from £1,000", "url": "https://www.meteor.co.uk/"},
    {"provider": "Isbank", "name": "1 Year Fixed Cash ISA via Meteor", "aer": 5.3, "term": 12, "isa": true, "note": "Locked for 1 year. From £1,000; takes ISA transfers", "url": "https://www.meteor.co.uk/"},
-   {"provider": "Secure Trust Bank", "name": "2 Year Fixed Rate Bond", "aer": 5.42, "term": 24, "note": "Locked for 2 years", "url": "https://www.securetrustbank.com/"}
+   {"provider": "Al Rayan Bank", "name": "2 Year Fixed Term Deposit via Meteor", "aer": 5.45, "term": 24, "note": "Locked for 2 years. Expected profit rate; from £1,000", "url": "https://www.meteor.co.uk/"}
   ]
  }
 }
