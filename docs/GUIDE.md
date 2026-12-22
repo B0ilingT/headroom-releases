@@ -171,6 +171,7 @@ On payday Home asks **Did your pay arrive?**
 - **Yes** records your pay and savings transfer so balances stay right.
 - **Different** lets you type what arrived. If it's £10 or more different, it offers to use it as your usual take-home.
 - **Not yet** asks again tomorrow.
+- If you've typed in a balance since payday, it also asks whether that balance already includes your pay, so it's never missed or counted twice.
 
 ### Coming up and recent payments
 <!-- also: upcoming, next bills, what's due, recent payments, latest, quick add, tap to log again -->
@@ -559,6 +560,10 @@ Set the amount owed, credit limit, APR, any 0% deal end date and the payment due
 <!-- shot: acc-onway | Track money that's on its way to you. -->
 
 **Accounts → + → Money on its way** or **Sell shares.** For a share sale it shows what you'll receive, your gain and the tax. Choose whether it's **Savings** (counted in net worth, not as money to spend) or **Spending money**, and where it goes when it arrives. It's ticked off by a bank notification, a statement, or by tapping **Yes** when Home asks.
+
+If you've typed in that account's balance since about the day the money was due, tapping **Yes** asks **Is it in your balance?** Choose **No, add it** if the balance is from before the money landed, or **Yes, it's already in** if the balance includes it. Either way it's counted once.
+
+**Was £X missed?** on Home means an older version ticked money off without adding it to your balance. **Add it** puts it right; **Already in** leaves the balance as it is.
 
 ### Credit score
 <!-- also: credit score, credit rating, experian, equifax, clearscore, transunion, credit karma -->

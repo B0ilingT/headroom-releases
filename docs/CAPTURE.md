@@ -103,7 +103,7 @@ The best way to catch everything: your bank's app tells you about each card paym
 | £47.81 sent to Alex Morgan and has left your account ending 1234 | A payment to Alex Morgan from the account ending 1234 (your payee rules apply) |
 | £821.09 sent to AMERICAN EXP 1005 and has left your account ending 1234 | **Paying off your Amex**: a card payment, not spending. Your Amex balance goes down and your current account goes down. |
 | Your current balance is £1,234.56 (e.g. Amex's weekly balance) | Sets that account's balance. Alerts about going below or over an amount, and statement balances, are ignored. |
-| £50.00 received from J SMITH & CO into account ending 1234 | Money in to that account. If someone owes you money and this is from them, it pays off what they owe, and anything over is money in. Your pay on payday is recorded as your pay. |
+| £50.00 received from J SMITH & CO into account ending 1234 | Money in to that account. If someone owes you money and this is from them, it pays off what they owe, and anything over is money in. Your pay on payday is recorded as your pay. Other wordings work too: *You've been paid £50 by…*, *J SMITH sent you £50*, *Payment of £50 from…*, *£50 paid to your account*. |
 
 On each current and savings account, set **Account number ends in** (the last 3 or 4 digits of the account number, e.g. 1234). On each card, set **Card ends in**. Accounts → tap the account.
 
