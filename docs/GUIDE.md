@@ -242,6 +242,8 @@ Tap any payment to change it. The rarer options are under **More options** on a 
 
 To delete, swipe the payment left in Spending. **Undo** appears for a few seconds.
 
+**Money in that was logged as spending:** bank alerts for money in go straight into your account, and any that an older version filed as payments are put right by themselves. If one still slips through, tap the payment → **This was money in**. It leaves your spending and goes into the account, and Headroom remembers who it's from for next time. If you'd already said that money arrived, it's counted once. When a bank alert looks like money in, Home asks **Was £X money in?** for you.
+
 ## Spending
 
 ### Transactions
@@ -346,6 +348,8 @@ Tap it to see the whole sum. Then:
 
 - **Get back on track:** spread it over this pay cycle, or about 1, 2 or 3 more months. Home and the widget use the plan's figure until it ends. **Stop the plan** any time. A longer plan is usually higher a week, but not always: if a later pay cycle has a yearly bill, a bill that comes out twice, a plan or trip, or is 5 weeks long, it can be lower, and that row says why, starting **Lower:**.
 - **Ways to make it easier:** skip a savings transfer, pause a subscription, or spend less in your biggest flexible categories.
+
+The first choice under **Get back on track** runs **until the payday after next**, because the money has to last through your next payday and the cycle after it. Your next payday is shown beside it.
 
 Common reasons it's low: a big card balance coming out of the next pay, bills before the payday after next, a plan with money set aside, or an early payday that has to last longer.
 
