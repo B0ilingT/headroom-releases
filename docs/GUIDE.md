@@ -647,7 +647,7 @@ Every prompt includes your pay, accounts, cards, loans, net worth, share scheme,
 <!-- also: bonus, bonus tax, bonus after tax, pension sacrifice, bonus sacrifice, espp calculator, share scheme calculator, what will my shares be worth -->
 <!-- shot: tool-bonus | The bonus tab: what you'd take home. -->
 
-**Bonus:** what you'd take home after tax, National Insurance and student loan, and how much of each £1 you keep. **Balance it with your pension** shows how putting some into your pension changes that.
+**Bonus:** what you'd take home after tax, National Insurance and student loan, and how much of each £1 you keep. Pick the payday it's **Paid on**: payroll works tax out month by month, so a big bonus early in the tax year has more tax taken on the day, and **Tax back in your pay by April** shows what should come back. **Balance it with your pension** shows how putting some into your pension changes that.
 
 **Shares & ESPP:** your shares at any price, with gain and tax if you sold; and the share scheme's current buying period, the price you'd pay with your discount, and what you'd have.
 
