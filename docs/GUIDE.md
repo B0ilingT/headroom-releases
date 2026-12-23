@@ -171,6 +171,8 @@ On payday Home asks **Did your pay arrive?**
 - **Yes** records your pay and savings transfer so balances stay right.
 - **Different** lets you type what arrived. If it's £10 or more different, it offers to use it as your usual take-home.
 - **Not yet** asks again tomorrow.
+- **Was £X your pay?** If money about the size of your pay has already come in, Home asks about that money instead, so your pay isn't added a second time.
+- Paid early? The money is in your account, but it's still next month's pay, so **Your money** holds it back until payday (*Pay for …, already in*).
 - If you've typed in a balance since payday, it also asks whether that balance already includes your pay, so it's never missed or counted twice.
 
 ### Coming up and recent payments
@@ -227,6 +229,12 @@ Set up automatic logging in **Tools → Settings → Automatic capture**. See [A
 
 When a bank notification says money **moved to your own account** (*£6,000.00 transferred to your Savings*, *You moved £250 into your pot*), it's logged as a **transfer** from your current account to that account, not as spending and never as a card payment. If you have more than one savings account and the notification doesn't name one, it's still a transfer: tap it to pick which account. Amounts of £1,000 and over are read in full, with or without a comma.
 
+- **One move counts once.** If both banks tell you about the same transfer, or you've already tapped *I've moved it*, it's one move. The same goes for paying off a card and the card's *thank you for your payment*.
+- **Headroom remembers.** Change where a transfer went, or what a payment to someone really was, and the next one to the same name is filed the same way.
+- **Refunds** go back into the week they arrive. Declined payments, and refunds still on their way, aren't logged.
+- **Bills:** a captured payment that matches one of your bills is filed as that bill.
+- **Wrong account?** Open the payment and change the account. Headroom remembers that card by its last 4 digits. See them all in **Tools → Settings → Payments and categories → Payment cards**.
+
 ### Changing a payment
 <!-- also: edit payment, change category, refund, money back, transfer, card payment, ignore, split, display name, statement text, rule, for a plan, more options -->
 <!-- shot: add-existing | An existing payment, with every option shown. -->
@@ -252,12 +260,26 @@ To delete, swipe the payment left in Spending. **Undo** appears for a few second
 
 The switch at the top moves between **Transactions** and **Insights**. **Import** is at the top right.
 
-- **Search** by name, category, statement text or amount. Results show a total.
+- **Money in and transfers** you've confirmed are in the same list as your payments. Money in is green. See [Money in](#money-in).
+- **Search** by name, category, statement text or amount (*12.50*, *£12.50* and *1,250* all work). Results show a total.
 - **Account chips** show one account.
 - **The month card:** spending this month against the same point last month, no-spend days, and a category bar. Tap a category to show only those payments.
 - **Swipe left** to delete. **Undo** puts it back.
 
 <!-- shot: spend-search | Search shows matching payments and their total. -->
+
+### Money in
+<!-- also: received, paid in, someone paid me, not my pay, own account, moved from savings, delete money in, change money in, refund received -->
+<!-- shot: spend-moneyin | Money in: say what it really was. -->
+
+Tap any money in, pay or transfer in **Spending → Transactions** to change its amount, name, account or date, or to say what it really was:
+
+- **Money in:** adds to the account. It isn't spending.
+- **My pay:** counts as this month's pay, so Home won't ask for it again.
+- **Transfer:** your own money moving between accounts. Pick the account it came from. The next one from the same name is filed the same way.
+- **Refund:** goes back into the week it arrived in.
+
+**Delete** removes it. **Undo** puts it back.
 
 ### Insights
 <!-- also: analysis, trends, reports, charts, stats, statistics, money plan, 50 30 20, needs wants, where my money goes, pointers, tips -->
@@ -376,13 +398,13 @@ Common reasons it's low: a big card balance coming out of the next pay, bills be
 <!-- also: save on payday, monthly savings, standing order to savings, bonus, upcoming bonus, bonus with pay, extra income, benefits, expenses paid back, shares bought, shares sold, windfall -->
 
 - **Savings transfer:** how much moves to savings on payday.
-- **Payday extras:** a bonus, share scheme purchases and sales, benefits or expenses paid back. Cash extras add to that payday's pay. A bonus paid with your pay goes here: type the bonus you were told about in **Bonus before tax** and the app fills in what lands after tax, National Insurance, student loan and pension, or type what lands yourself. A bonus paid on another day goes in [Money on its way](#money-on-its-way), with the date you expect it.
+- **Payday extras:** a bonus, share scheme purchases and sales, benefits or expenses paid back. Cash extras add to that payday's pay. A bonus paid with your pay goes here: type the bonus you were told about in **Bonus before tax** and the app fills in what lands after tax, National Insurance, student loan and pension, or type what lands yourself. A share sale or purchase also changes the holding; deleting it puts the shares back. A bonus paid on another day goes in [Money on its way](#money-on-its-way), with the date you expect it.
 
 ### Bills and subscriptions
 <!-- also: direct debits, standing orders, regular payments, recurring, subscriptions, rent, mortgage, council tax, energy, phone, streaming, price rise, free trial, bill went up -->
 <!-- shot: bud-bills | Bills and subscriptions, with when each is next due. -->
 
-Each bill has a name, type, amount, how often (monthly, yearly, weekly, every 4 weeks), day, account, and **On statements as** so imported payments match it. Bills move the right account's balance on their due date.
+Each bill has a name, type, amount, how often (monthly, yearly, weekly, every 4 weeks), day, account, and **On statements as** so imported payments match it. Bills move the right account's balance on their due date. When the payment itself shows up, a few days early or late or from another account, that's what counts and the due date isn't taken off as well.
 
 - **Found in your statements:** regular payments spotted in imports. **Add** turns one into a bill.
 - **Price changes:** if a bill was paid at a different amount, it shows **Last paid £X**. Tap **Use that amount**.
@@ -505,7 +527,7 @@ Savings and investments can be marked **Locked away** (a fixed-term bond, say) s
 <!-- also: update balance, correct balance, balance wrong, sync, reconcile, refresh balances, fix balance -->
 <!-- shot: acc-balances | Update balances: type what your banking apps show. -->
 
-**Update balances** shows the app's estimate for each account. Type what your banking apps say and it starts from your figures. Corrections are never logged as spending.
+**Update balances** shows the app's estimate for each account. Type what your banking apps say and it starts from your figures. Corrections are never logged as spending. For a card or loan, type what you owe. A card that's in credit shows a minus, and stays that way if you leave it.
 
 After that, balances move by themselves with your spending, card payments, transfers, bills on their due dates, confirmed pay, weekly top-ups and repayments. Savings with a rate earn interest monthly; cards you don't clear gather interest.
 
@@ -600,7 +622,7 @@ Each account shows its provider's icon, guessed from the name. To change it, ope
 <!-- also: strategy, what if, scenario, plan ahead, compare, pay off loan early, sell shares, move money, overpay -->
 <!-- shot: fut-strategy | A strategy is a set of moves you're planning. -->
 
-A strategy is a set of planned moves, for example: sell some shares in April, pay off the car loan in May, move £200 a month into an ISA, a pay rise, a car deposit, or a lower weekly budget. Turn strategies on or off to compare **with** and **as things are**, on the chart and account by account. It's a projection, not a promise.
+A strategy is a set of planned moves, for example: sell some shares in April, pay off the car loan in May, move £200 a month into an ISA, a pay rise, a car deposit, or a lower weekly budget. Turn strategies on or off to compare **with** and **as things are**, on the chart and account by account. It's a projection, not a promise. Your next payday is the first month. Trips, yearly bills, plans and a savings transfer you've chosen to skip are taken into account in the month they happen.
 
 ### Pay rise outlook
 <!-- also: pay rise, raise, salary increase, promotion, new job, pay review, benchmark pay, am I underpaid -->
@@ -777,7 +799,7 @@ Everything lives on your phone. The app only goes online for share prices, logos
 - **Paying you back?** money in from people who owe you.
 - **Not on this statement**, such as cash.
 
-Importing the same file twice is safe.
+Importing the same file twice is safe. A payment you already have on another account is moved rather than added again, money between your own accounts is spotted, and choices you've made before are used.
 
 ## Widgets
 
@@ -822,7 +844,7 @@ Every box only takes values that make sense for it. Amounts, prices, salaries an
 If something is out of range when you leave the box or tap **Save**, it's set to the nearest sensible value and a short message says why. Save waits for one more tap so you can check it. Figures saved before this rule are left alone unless you change them.
 
 #### A bill is counted twice
-Open the bill in **Budget** and set **On statements as** to part of the statement text, so the imported payment is recognised as that bill.
+Open the bill in **Budget** and set **On statements as** to part of the statement text, so the imported payment is recognised as that bill. A payment within about a week of the due date, for about the right amount, is matched by itself.
 
 #### A card payment shows as spending
 Open it → **Card payment** → choose the card, with "Use this for every payment like this" on.
