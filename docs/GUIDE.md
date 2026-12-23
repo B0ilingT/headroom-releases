@@ -451,7 +451,9 @@ Every goal gets a read, live as you type: **Looks affordable** (green), **Doable
 <!-- also: emergency fund, rainy day, safety net, savings goal, net worth target, targets -->
 <!-- shot: bud-targets | Your emergency fund and overall savings targets. -->
 
-Two targets at the end of Budget, with progress: your **emergency fund** and a **savings goal** for everything outside your pension. Tap either to change it.
+Two targets at the end of Budget, with progress: your **emergency fund** and a **savings goal** on top of it. Tap either to change it.
+
+The savings goal counts everything outside your pension **except your emergency fund**, so the same money never counts twice. If your emergency fund account holds more than its target, the extra counts towards the goal. With no emergency fund target set, the whole account is left out. Money earmarked for things you're saving for still counts until you spend it.
 
 ## Accounts
 
