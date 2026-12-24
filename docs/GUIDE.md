@@ -451,7 +451,9 @@ Each goal has a target, what's saved, and an optional date or monthly amount. It
 
 - **Paid from:** **Savings transfer** (uses the transfer you already make), **Weekly budget** (takes the monthly amount off what you can spend) or **Only what I add**.
 - **Kept in:** link a goal to a savings account, pot or investment, and its progress is that account's balance.
+- **Counts towards savings goal** (shown when you've set a savings goal): off, the money is kept apart from your overall savings goal; on, it counts towards it.
 - **Add money** records money you put towards it.
+- Bought it? Delete it, so its money isn't still held back.
 
 <!-- shot: bud-goal | One goal. -->
 
@@ -475,7 +477,9 @@ Every goal gets a read, live as you type: **Looks affordable** (green), **Doable
 
 Two targets at the end of Budget, with progress: your **emergency fund** and a **savings goal** on top of it. Tap either to change it.
 
-The savings goal counts everything outside your pension **except your emergency fund**, so the same money never counts twice. If your emergency fund account holds more than its target, the extra counts towards the goal. With no emergency fund target set, the whole account is left out. Money earmarked for things you're saving for still counts until you spend it.
+The savings goal counts everything outside your pension **except your emergency fund and money earmarked** for things you're saving for, so each pound only has one job. If your emergency fund account holds more than its target, the extra counts towards the goal. With no emergency fund target set, the whole account is left out.
+
+Saving for something that is part of the goal, such as a house deposit? Open it in **Saving for** and turn on **Counts towards savings goal**.
 
 ## Accounts
 
