@@ -55,6 +55,15 @@ The tab bar at the bottom has five tabs. Each one answers one question:
 - **+** (round, bottom right) on Home and Spending logs a payment. **+** at the top of Budget and Accounts adds anything that belongs there.
 - **Tap a figure to see what's behind it.** Figures with a small **›** open the payments or accounts they're made from. See [Follow a figure](#follow-a-figure).
 
+### Messages and loading
+<!-- also: toast, tick, exclamation mark, spinner, loading, grey boxes, are you sure, confirm, title bar, scroll to top, vibration, haptics, tap feedback -->
+
+- **Short messages** at the bottom say what just happened: a green tick means it's done, an orange **!** means something needs fixing, and a spinner means it's still working. If there's an **Undo**, you have a few seconds to tap it.
+- **Anything that can't be undone asks first**, from the bottom of the screen. **Cancel**, or a tap outside, changes nothing.
+- **Scrolled a long way down?** The screen's title and its buttons stay in a small bar at the top. Tap the title to go back to the top.
+- **Grey placeholders** show while something is being fetched, such as your calendar.
+- On iPhones running iOS 17.4 to 26.4, saving something also gives a light tap you can feel. Newer versions of iOS don't allow this, so the tick does the job.
+
 ### Follow a figure
 <!-- also: tap a number, where does this number come from, drill down, see payments behind, links, connected figures, filter chip -->
 
@@ -782,7 +791,7 @@ Puts Headroom on your iPhone's Home Screen with its own icon, so it opens like a
 - **Restore** from a backup file or pasted text.
 - **Go back to an earlier version** of the app (your data isn't touched).
 - **Copy diagnostics** for reporting a problem: never amounts or names.
-- **Erase all data** (tap twice).
+- **Erase all data.** It asks first, and **Cancel** leaves everything as it was.
 
 Everything lives on your phone. The app only goes online for share prices, logos, inflation figures, updates, Trading 212 if connected, and Claude if you add a key.
 
